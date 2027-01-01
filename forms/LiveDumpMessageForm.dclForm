@@ -1,0 +1,68 @@
+{
+  "version": 10,
+  "root": {
+    "class": "TForm",
+    "name": "LiveDumpMessageForm",
+    "properties": {
+      "BorderStyle": "Dialog",
+      "CancelButton": {
+        "$ref": "OkButton"
+      },
+      "Caption": "Capture kernel memory dump",
+      "Geometry": {
+        "x": 200,
+        "y": 200,
+        "clientWidth": 321,
+        "clientHeight": 114
+      }
+    },
+    "components": [
+      {
+        "class": "TLabel",
+        "name": "MessageLabel",
+        "parent": "LiveDumpMessageForm",
+        "properties": {
+          "Geometry": {
+            "x": 11,
+            "y": 11,
+            "width": 300,
+            "height": 41
+          },
+          "WordWrap": true
+        }
+      },
+      {
+        "class": "TButton",
+        "name": "OkButton",
+        "parent": "LiveDumpMessageForm",
+        "properties": {
+          "Caption": "OK",
+          "Geometry": {
+            "x": 236,
+            "y": 81,
+            "width": 75,
+            "height": 24
+          },
+          "ModalResult": "Accepted"
+        }
+      },
+      {
+        "class": "TTextEdit",
+        "name": "ReasonEdit",
+        "parent": "LiveDumpMessageForm",
+        "properties": {
+          "BackgroundColor": "ControlFace",
+          "Border": false,
+          "Geometry": {
+            "x": 11,
+            "y": 41,
+            "width": 300,
+            "height": 41
+          },
+          "Multiline": true,
+          "ReadOnly": true
+        }
+      }
+    ]
+  }
+}

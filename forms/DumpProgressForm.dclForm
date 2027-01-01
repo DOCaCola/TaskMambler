@@ -1,0 +1,51 @@
+{
+  "version": 10,
+  "root": {
+    "class": "TForm",
+    "name": "DumpProgressForm",
+    "properties": {
+      "BorderStyle": "Dialog",
+      "CancelButton": {
+        "$ref": "CancelButton"
+      },
+      "Caption": "Dumping process",
+      "Geometry": {
+        "x": 200,
+        "y": 200,
+        "clientWidth": 321,
+        "clientHeight": 81
+      }
+    },
+    "components": [
+      {
+        "class": "TLabel",
+        "name": "WaitLabel",
+        "parent": "DumpProgressForm",
+        "properties": {
+          "Caption": "Writing the memory of the process to a file...",
+          "Geometry": {
+            "x": 11,
+            "y": 11,
+            "width": 300,
+            "height": 13
+          }
+        }
+      },
+      {
+        "class": "TButton",
+        "name": "CancelButton",
+        "parent": "DumpProgressForm",
+        "properties": {
+          "Caption": "Cancel",
+          "Geometry": {
+            "x": 236,
+            "y": 41,
+            "width": 75,
+            "height": 23
+          },
+          "ModalResult": "Cancelled"
+        }
+      }
+    ]
+  }
+}

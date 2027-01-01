@@ -1,0 +1,53 @@
+#include <winres.h>
+#include "app/resource_ids.h"
+#include "strings.rc"
+
+IDI_TASK_MAMBLER ICON "icons/task-mambler.ico"
+IDI_DEFAULT_WINDOW ICON "icons/window.ico"
+IDI_SERVICE_HOST ICON "icons/service-host.ico"
+IDI_DEFAULT_USER ICON "icons/user.ico"
+IDI_SERVICE ICON "icons/service.ico"
+201 ICON "icons/tray-00.ico"
+202 ICON "icons/tray-01.ico"
+203 ICON "icons/tray-02.ico"
+204 ICON "icons/tray-03.ico"
+205 ICON "icons/tray-04.ico"
+206 ICON "icons/tray-05.ico"
+207 ICON "icons/tray-06.ico"
+208 ICON "icons/tray-07.ico"
+209 ICON "icons/tray-08.ico"
+210 ICON "icons/tray-09.ico"
+211 ICON "icons/tray-10.ico"
+212 ICON "icons/tray-11.ico"
+
+#define TASK_MAMBLER_STRING2(Value) #Value
+#define TASK_MAMBLER_STRING(Value) TASK_MAMBLER_STRING2(Value)
+#define TASK_MAMBLER_VERSION_TEXT TASK_MAMBLER_STRING(TASK_MAMBLER_VERSION_MAJOR) "." \
+    TASK_MAMBLER_STRING(TASK_MAMBLER_VERSION_MINOR) "." TASK_MAMBLER_STRING(TASK_MAMBLER_VERSION_PATCH)
+
+VS_VERSION_INFO VERSIONINFO
+FILEVERSION TASK_MAMBLER_VERSION_MAJOR, TASK_MAMBLER_VERSION_MINOR, TASK_MAMBLER_VERSION_PATCH, 0
+PRODUCTVERSION TASK_MAMBLER_VERSION_MAJOR, TASK_MAMBLER_VERSION_MINOR, TASK_MAMBLER_VERSION_PATCH, 0
+FILEFLAGSMASK VS_FFI_FILEFLAGSMASK
+FILEFLAGS 0
+FILEOS VOS_NT_WINDOWS32
+FILETYPE VFT_APP
+FILESUBTYPE VFT2_UNKNOWN
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "FileDescription", "Task Mambler"
+            VALUE "FileVersion", TASK_MAMBLER_VERSION_TEXT
+            VALUE "InternalName", "TaskMambler"
+            VALUE "OriginalFilename", "TaskMambler.exe"
+            VALUE "ProductName", "Task Mambler"
+            VALUE "ProductVersion", TASK_MAMBLER_VERSION_TEXT
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END

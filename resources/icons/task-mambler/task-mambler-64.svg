@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="border" x1="0" y1="8" x2="0" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#11679A"/>
+      <stop offset="1" stop-color="#064C73"/>
+    </linearGradient>
+    <linearGradient id="fill" x1="0" y1="20" x2="0" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#36A6AB"/>
+      <stop offset="1" stop-color="#1F8397"/>
+    </linearGradient>
+    <clipPath id="screen">
+      <rect x="4" y="12" width="56" height="40"/>
+    </clipPath>
+  </defs>
+  <rect x="0" y="8" width="64" height="48" rx="3.5" fill="url(#border)"/>
+  <rect x="4" y="12" width="56" height="40" fill="#07425E"/>
+  <g clip-path="url(#screen)">
+    <polygon points="4,52 4,38.28 8.788,37.84 12.2096,41.34 14.164,38.54 18.2184,17.976 22.1776,25.352 24.2776,31.756 29.9952,31.596 32.4424,35.688 34.0048,36.012 36.0544,43.924 38.8432,41.608 41.5312,40.696 44.9472,22.66 47.736,36.172 50.8608,34.612 55.408,38.164 60,38.52 60,52" fill="url(#fill)"/>
+    <polyline points="4,38.28 8.788,37.84 12.2096,41.34 14.164,38.54 18.2184,17.976 22.1776,25.352 24.2776,31.756 29.9952,31.596 32.4424,35.688 34.0048,36.012 36.0544,43.924 38.8432,41.608 41.5312,40.696 44.9472,22.66 47.736,36.172 50.8608,34.612 55.408,38.164 60,38.52" fill="none" stroke="#8BFAE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+</svg>

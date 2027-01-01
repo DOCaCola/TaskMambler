@@ -1,0 +1,52 @@
+{
+  "version": 10,
+  "root": {
+    "class": "TForm",
+    "name": "LiveDumpProgressForm",
+    "properties": {
+      "BorderStyle": "Dialog",
+      "CancelButton": {
+        "$ref": "CancelButton"
+      },
+      "Caption": "Capture kernel memory dump",
+      "Geometry": {
+        "x": 200,
+        "y": 200,
+        "clientWidth": 321,
+        "clientHeight": 81
+      }
+    },
+    "components": [
+      {
+        "class": "TLabel",
+        "name": "WaitLabel",
+        "parent": "LiveDumpProgressForm",
+        "properties": {
+          "Caption": "Writing the kernel memory to a file...",
+          "Geometry": {
+            "x": 11,
+            "y": 11,
+            "width": 263,
+            "height": 41
+          },
+          "WordWrap": true
+        }
+      },
+      {
+        "class": "TButton",
+        "name": "CancelButton",
+        "parent": "LiveDumpProgressForm",
+        "properties": {
+          "Caption": "Cancel",
+          "Geometry": {
+            "x": 236,
+            "y": 41,
+            "width": 75,
+            "height": 23
+          },
+          "ModalResult": "Cancelled"
+        }
+      }
+    ]
+  }
+}

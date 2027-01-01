@@ -1,0 +1,84 @@
+{
+  "version": 10,
+  "root": {
+    "class": "TForm",
+    "name": "LiveDumpRetryForm",
+    "properties": {
+      "BorderStyle": "Dialog",
+      "CancelButton": {
+        "$ref": "OkButton"
+      },
+      "Caption": "Capture kernel memory dump",
+      "Geometry": {
+        "x": 200,
+        "y": 200,
+        "clientWidth": 285,
+        "clientHeight": 114
+      }
+    },
+    "components": [
+      {
+        "class": "TLabel",
+        "name": "FailedLabel",
+        "parent": "LiveDumpRetryForm",
+        "properties": {
+          "Caption": "No live dump was created.",
+          "Geometry": {
+            "x": 11,
+            "y": 11,
+            "width": 300,
+            "height": 41
+          },
+          "WordWrap": true
+        }
+      },
+      {
+        "class": "TButton",
+        "name": "OkButton",
+        "parent": "LiveDumpRetryForm",
+        "properties": {
+          "Caption": "OK",
+          "Geometry": {
+            "x": 123,
+            "y": 81,
+            "width": 75,
+            "height": 24
+          },
+          "ModalResult": "Accepted"
+        }
+      },
+      {
+        "class": "TButton",
+        "name": "RetryButton",
+        "parent": "LiveDumpRetryForm",
+        "properties": {
+          "Caption": "Retry",
+          "Geometry": {
+            "x": 201,
+            "y": 81,
+            "width": 75,
+            "height": 24
+          },
+          "ModalResult": "Retry"
+        }
+      },
+      {
+        "class": "TTextEdit",
+        "name": "ReasonEdit",
+        "parent": "LiveDumpRetryForm",
+        "properties": {
+          "BackgroundColor": "ControlFace",
+          "Border": false,
+          "Geometry": {
+            "x": 11,
+            "y": 41,
+            "width": 300,
+            "height": 41
+          },
+          "Multiline": true,
+          "ReadOnly": true
+        }
+      }
+    ]
+  }
+}

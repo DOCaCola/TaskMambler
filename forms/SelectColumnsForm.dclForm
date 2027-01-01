@@ -1,0 +1,273 @@
+{
+  "version": 10,
+  "root": {
+    "class": "TForm",
+    "name": "SelectColumnsForm",
+    "properties": {
+      "BorderStyle": "Dialog",
+      "CancelButton": {
+        "$ref": "CancelButton"
+      },
+      "Caption": "Select columns",
+      "DefaultButton": {
+        "$ref": "OkButton"
+      },
+      "Geometry": {
+        "x": 200,
+        "y": 200,
+        "clientWidth": 600,
+        "clientHeight": 410
+      },
+      "MinHeight": 410,
+      "MinWidth": 600,
+      "ShowInTaskbar": false
+    },
+    "components": [
+      {
+        "class": "TLabel",
+        "name": "AvailableLabel",
+        "parent": "SelectColumnsForm",
+        "properties": {
+          "Caption": "A&vailable columns:",
+          "FocusControl": {
+            "$ref": "AvailableList"
+          },
+          "Geometry": {
+            "x": 11,
+            "y": 11,
+            "width": 200,
+            "height": 13
+          }
+        }
+      },
+      {
+        "class": "TSearchBox",
+        "name": "SearchBox",
+        "parent": "SelectColumnsForm",
+        "properties": {
+          "ClearButton": true,
+          "Geometry": {
+            "x": 11,
+            "y": 28,
+            "width": 200,
+            "height": 23
+          },
+          "TextHint": "Search columns"
+        }
+      },
+      {
+        "class": "TListView",
+        "name": "AvailableList",
+        "parent": "SelectColumnsForm",
+        "properties": {
+          "Anchors": [
+            "Left",
+            "Top",
+            "Bottom"
+          ],
+          "Geometry": {
+            "x": 11,
+            "y": 57,
+            "width": 200,
+            "height": 241
+          }
+        }
+      },
+      {
+        "class": "TButton",
+        "name": "AddButton",
+        "parent": "SelectColumnsForm",
+        "properties": {
+          "Caption": "&Add →",
+          "Geometry": {
+            "x": 219,
+            "y": 140,
+            "width": 82,
+            "height": 23
+          }
+        }
+      },
+      {
+        "class": "TButton",
+        "name": "RemoveButton",
+        "parent": "SelectColumnsForm",
+        "properties": {
+          "Caption": "← &Remove",
+          "Geometry": {
+            "x": 219,
+            "y": 170,
+            "width": 82,
+            "height": 23
+          }
+        }
+      },
+      {
+        "class": "TLabel",
+        "name": "ShownLabel",
+        "parent": "SelectColumnsForm",
+        "properties": {
+          "Caption": "&Shown columns:",
+          "FocusControl": {
+            "$ref": "ShownList"
+          },
+          "Geometry": {
+            "x": 309,
+            "y": 11,
+            "width": 198,
+            "height": 13
+          }
+        }
+      },
+      {
+        "class": "TListView",
+        "name": "ShownList",
+        "parent": "SelectColumnsForm",
+        "properties": {
+          "Anchors": [
+            "Left",
+            "Top",
+            "Right",
+            "Bottom"
+          ],
+          "Geometry": {
+            "x": 309,
+            "y": 28,
+            "width": 198,
+            "height": 270
+          }
+        }
+      },
+      {
+        "class": "TButton",
+        "name": "UpButton",
+        "parent": "SelectColumnsForm",
+        "properties": {
+          "Anchors": [
+            "Top",
+            "Right"
+          ],
+          "Caption": "Move &up",
+          "Geometry": {
+            "x": 514,
+            "y": 28,
+            "width": 75,
+            "height": 23
+          }
+        }
+      },
+      {
+        "class": "TButton",
+        "name": "DownButton",
+        "parent": "SelectColumnsForm",
+        "properties": {
+          "Anchors": [
+            "Top",
+            "Right"
+          ],
+          "Caption": "Move &down",
+          "Geometry": {
+            "x": 514,
+            "y": 58,
+            "width": 75,
+            "height": 23
+          }
+        }
+      },
+      {
+        "class": "TLabel",
+        "name": "AboutTitle",
+        "parent": "SelectColumnsForm",
+        "properties": {
+          "Anchors": [
+            "Left",
+            "Right",
+            "Bottom"
+          ],
+          "Caption": "",
+          "Geometry": {
+            "x": 11,
+            "y": 309,
+            "width": 578,
+            "height": 13
+          }
+        }
+      },
+      {
+        "class": "TLabel",
+        "name": "AboutText",
+        "parent": "SelectColumnsForm",
+        "properties": {
+          "Anchors": [
+            "Left",
+            "Right",
+            "Bottom"
+          ],
+          "Caption": "",
+          "Geometry": {
+            "x": 11,
+            "y": 326,
+            "width": 578,
+            "height": 39
+          },
+          "WordWrap": true
+        }
+      },
+      {
+        "class": "TButton",
+        "name": "ResetButton",
+        "parent": "SelectColumnsForm",
+        "properties": {
+          "Anchors": [
+            "Left",
+            "Bottom"
+          ],
+          "Caption": "Rese&t to defaults",
+          "Geometry": {
+            "x": 11,
+            "y": 376,
+            "width": 110,
+            "height": 23
+          }
+        }
+      },
+      {
+        "class": "TButton",
+        "name": "OkButton",
+        "parent": "SelectColumnsForm",
+        "properties": {
+          "Anchors": [
+            "Right",
+            "Bottom"
+          ],
+          "Caption": "OK",
+          "Geometry": {
+            "x": 433,
+            "y": 376,
+            "width": 75,
+            "height": 23
+          },
+          "ModalResult": "Accepted"
+        }
+      },
+      {
+        "class": "TButton",
+        "name": "CancelButton",
+        "parent": "SelectColumnsForm",
+        "properties": {
+          "Anchors": [
+            "Right",
+            "Bottom"
+          ],
+          "Caption": "Cancel",
+          "Geometry": {
+            "x": 514,
+            "y": 376,
+            "width": 75,
+            "height": 23
+          },
+          "ModalResult": "Cancelled"
+        }
+      }
+    ]
+  }
+}

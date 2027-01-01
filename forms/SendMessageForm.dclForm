@@ -1,0 +1,117 @@
+{
+  "version": 10,
+  "root": {
+    "class": "TForm",
+    "name": "SendMessageForm",
+    "properties": {
+      "BorderStyle": "Dialog",
+      "CancelButton": {
+        "$ref": "CancelButton"
+      },
+      "Caption": "Send Message",
+      "DefaultButton": {
+        "$ref": "OkButton"
+      },
+      "Geometry": {
+        "x": 200,
+        "y": 200,
+        "clientWidth": 321,
+        "clientHeight": 189
+      }
+    },
+    "components": [
+      {
+        "class": "TLabel",
+        "name": "TitleLabel",
+        "parent": "SendMessageForm",
+        "properties": {
+          "Caption": "&Message title:",
+          "Geometry": {
+            "x": 11,
+            "y": 11,
+            "width": 300,
+            "height": 13
+          }
+        }
+      },
+      {
+        "class": "TTextEdit",
+        "name": "TitleEdit",
+        "parent": "SendMessageForm",
+        "properties": {
+          "Geometry": {
+            "x": 11,
+            "y": 28,
+            "width": 300,
+            "height": 41
+          },
+          "MaxLength": 260,
+          "Multiline": true
+        }
+      },
+      {
+        "class": "TLabel",
+        "name": "MessageLabel",
+        "parent": "SendMessageForm",
+        "properties": {
+          "Caption": "Me&ssage:",
+          "Geometry": {
+            "x": 11,
+            "y": 81,
+            "width": 300,
+            "height": 13
+          }
+        }
+      },
+      {
+        "class": "TTextEdit",
+        "name": "MessageEdit",
+        "parent": "SendMessageForm",
+        "properties": {
+          "Geometry": {
+            "x": 11,
+            "y": 98,
+            "width": 300,
+            "height": 41
+          },
+          "MaxLength": 260,
+          "Multiline": true
+        },
+        "events": {
+          "OnEditChange": "MessageChanged"
+        }
+      },
+      {
+        "class": "TButton",
+        "name": "OkButton",
+        "parent": "SendMessageForm",
+        "properties": {
+          "Caption": "OK",
+          "Enabled": false,
+          "Geometry": {
+            "x": 155,
+            "y": 154,
+            "width": 75,
+            "height": 23
+          },
+          "ModalResult": "Accepted"
+        }
+      },
+      {
+        "class": "TButton",
+        "name": "CancelButton",
+        "parent": "SendMessageForm",
+        "properties": {
+          "Caption": "Cancel",
+          "Geometry": {
+            "x": 236,
+            "y": 154,
+            "width": 75,
+            "height": 23
+          },
+          "ModalResult": "Cancelled"
+        }
+      }
+    ]
+  }
+}

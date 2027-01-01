@@ -1,0 +1,119 @@
+{
+  "version": 10,
+  "root": {
+    "class": "TForm",
+    "name": "WaitChainForm",
+    "properties": {
+      "BorderStyle": "Dialog",
+      "CancelButton": {
+        "$ref": "CancelButton"
+      },
+      "Caption": "Analyze wait chain",
+      "DefaultButton": {
+        "$ref": "CancelButton"
+      },
+      "Geometry": {
+        "x": 200,
+        "y": 200,
+        "clientWidth": 411,
+        "clientHeight": 288
+      }
+    },
+    "components": [
+      {
+        "class": "TLabel",
+        "name": "StatusLabel",
+        "parent": "WaitChainForm",
+        "properties": {
+          "BorderStyle": "Sunken",
+          "Caption": "Analyzing",
+          "Geometry": {
+            "x": 11,
+            "y": 11,
+            "width": 390,
+            "height": 42
+          },
+          "WordWrap": true
+        }
+      },
+      {
+        "class": "TTreeView",
+        "name": "ChainTree",
+        "parent": "WaitChainForm",
+        "properties": {
+          "CheckBoxes": true,
+          "Enabled": false,
+          "Geometry": {
+            "x": 11,
+            "y": 65,
+            "width": 390,
+            "height": 114
+          },
+          "ReadOnly": true,
+          "ShowButtons": false,
+          "ShowRoot": false
+        }
+      },
+      {
+        "class": "TLabel",
+        "name": "ExplanationLabel",
+        "parent": "WaitChainForm",
+        "properties": {
+          "Caption": "Each entry in the tree waits for something that the entry below it holds. The selected process can go on once the whole chain is released.",
+          "Enabled": false,
+          "Geometry": {
+            "x": 11,
+            "y": 190,
+            "width": 390,
+            "height": 52
+          },
+          "WordWrap": true
+        }
+      },
+      {
+        "class": "TLinkLabel",
+        "name": "MoreLink",
+        "parent": "WaitChainForm",
+        "properties": {
+          "Caption": "<a href=\"https://go.microsoft.com/fwlink/?LinkID=136333\">More about wait chains</a>",
+          "Geometry": {
+            "x": 11,
+            "y": 254,
+            "width": 195,
+            "height": 13
+          }
+        }
+      },
+      {
+        "class": "TButton",
+        "name": "EndButton",
+        "parent": "WaitChainForm",
+        "properties": {
+          "Caption": "&End process",
+          "Enabled": false,
+          "Geometry": {
+            "x": 221,
+            "y": 254,
+            "width": 99,
+            "height": 23
+          }
+        }
+      },
+      {
+        "class": "TButton",
+        "name": "CancelButton",
+        "parent": "WaitChainForm",
+        "properties": {
+          "Caption": "Cancel",
+          "Geometry": {
+            "x": 326,
+            "y": 254,
+            "width": 75,
+            "height": 23
+          },
+          "ModalResult": "Cancelled"
+        }
+      }
+    ]
+  }
+}

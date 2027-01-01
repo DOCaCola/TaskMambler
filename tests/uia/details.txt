@@ -1,0 +1,117 @@
+Window 'Task Mambler' +Window +Transform
+  StatusBar ''
+    ToolBar ''
+      Button 'Fewer details' help='Switch to the short list of open apps' +Invoke
+    Text 'CPU Usage: 3%'
+    Text 'Physical Memory: 60%'
+    Text 'Processes: 250'
+  Pane ''
+    Pane ''
+      Pane ''
+        Pane 'Details'
+          Pane ''
+            DataGrid 'Details' +Selection +Scroll +Grid +Table +ItemContainer
+              ScrollBar 'Vertikale Bildlaufleiste' +RangeValue
+                Button 'Bildlauf nach oben' +Invoke
+                Thumb 'Position'
+                Button 'Seite nach unten' +Invoke
+                Button 'Bildlauf nach unten' +Invoke
+              Header 'Headersteuerelement'
+                HeaderItem 'Name' +Invoke
+                HeaderItem 'PID' help='Number that identifies the process' +Invoke
+                HeaderItem 'Status' help='Whether the process is running or suspended' +Invoke
+                HeaderItem 'User name' +Invoke
+                HeaderItem 'CPU' help='Share of the processor time of all cores' +Invoke
+                HeaderItem 'Memory (active private working set)' help='Physical memory that belongs to this process alone. Suspended apps count as zero.' +Invoke
+                HeaderItem 'Architecture' help='Processor type the program was built for' +Invoke
+                HeaderItem 'Description' +Invoke
+              DataItem 'audiohelper.exe' +Invoke +SelectionItem +ScrollItem
+                Text 'Name' +Value +GridItem +TableItem
+                Text 'PID' +Value +GridItem +TableItem
+                Text 'Status' +Value +GridItem +TableItem
+                Text 'User name' +Value +GridItem +TableItem
+                Text 'CPU' +Value +GridItem +TableItem
+                Text 'Memory (active private working set)' +Value +GridItem +TableItem
+                Text 'Architecture' +Value +GridItem +TableItem
+                Text 'Description' +Value +GridItem +TableItem
+              DataItem 'audiohelper.exe' +Invoke +SelectionItem +ScrollItem
+                Text 'Name' +Value +GridItem +TableItem
+                Text 'PID' +Value +GridItem +TableItem
+                Text 'Status' +Value +GridItem +TableItem
+                Text 'User name' +Value +GridItem +TableItem
+                Text 'CPU' +Value +GridItem +TableItem
+                Text 'Memory (active private working set)' +Value +GridItem +TableItem
+                Text 'Architecture' +Value +GridItem +TableItem
+                Text 'Description' +Value +GridItem +TableItem
+              DataItem 'audiohelper.exe' +Invoke +SelectionItem +ScrollItem
+                Text 'Name' +Value +GridItem +TableItem
+                Text 'PID' +Value +GridItem +TableItem
+                Text 'Status' +Value +GridItem +TableItem
+                Text 'User name' +Value +GridItem +TableItem
+                Text 'CPU' +Value +GridItem +TableItem
+                Text 'Memory (active private working set)' +Value +GridItem +TableItem
+                Text 'Architecture' +Value +GridItem +TableItem
+                Text 'Description' +Value +GridItem +TableItem
+              DataItem 'audiohelper.exe' +Invoke +SelectionItem +ScrollItem
+                Text 'Name' +Value +GridItem +TableItem
+                Text 'PID' +Value +GridItem +TableItem
+                Text 'Status' +Value +GridItem +TableItem
+                Text 'User name' +Value +GridItem +TableItem
+                Text 'CPU' +Value +GridItem +TableItem
+                Text 'Memory (active private working set)' +Value +GridItem +TableItem
+                Text 'Architecture' +Value +GridItem +TableItem
+                Text 'Description' +Value +GridItem +TableItem
+              DataItem 'backupagent.exe' +Invoke +SelectionItem +ScrollItem
+                Text 'Name' +Value +GridItem +TableItem
+                Text 'PID' +Value +GridItem +TableItem
+                Text 'Status' +Value +GridItem +TableItem
+                Text 'User name' +Value +GridItem +TableItem
+                Text 'CPU' +Value +GridItem +TableItem
+                Text 'Memory (active private working set)' +Value +GridItem +TableItem
+                Text 'Architecture' +Value +GridItem +TableItem
+                Text 'Description' +Value +GridItem +TableItem
+              DataItem 'backupagent.exe' +Invoke +SelectionItem +ScrollItem
+                Text 'Name' +Value +GridItem +TableItem
+                Text 'PID' +Value +GridItem +TableItem
+                Text 'Status' +Value +GridItem +TableItem
+                Text 'User name' +Value +GridItem +TableItem
+                Text 'CPU' +Value +GridItem +TableItem
+                Text 'Memory (active private working set)' +Value +GridItem +TableItem
+                Text 'Architecture' +Value +GridItem +TableItem
+                Text 'Description' +Value +GridItem +TableItem
+              ...
+            Pane ''
+            Pane ''
+      Pane ''
+        Pane ''
+          ToolBar ''
+            Button 'Run new task' help='Run a new task' +Invoke
+            Separator ''
+            Button 'End task' help='End the selected process' +Invoke
+            Button 'More commands' help='More commands' +Invoke
+        Edit '' help='Find by name, publisher or PID' +Value
+          Edit '' help='Search...' +Value
+          Button 'Search' help='Search' +Invoke
+    Pane ''
+    Pane ''
+      Tab 'Tab control' +Selection
+        TabItem 'Processes' +SelectionItem
+        TabItem 'Performance' +SelectionItem
+        TabItem 'App history' +SelectionItem
+        TabItem 'Startup' +SelectionItem
+        TabItem 'Users' +SelectionItem
+        TabItem 'Details' +SelectionItem
+        TabItem 'Services' +SelectionItem
+
+Start: DataItem 'audiohelper.exe' +Invoke +SelectionItem +ScrollItem
+Tab: HeaderItem 'Name' +Invoke
+Tab: Button 'Fewer details' help='Switch to the short list of open apps' +Invoke
+Tab: TabItem 'Details' +SelectionItem
+Tab: Button 'Run new task' help='Run a new task' +Invoke
+Tab: Edit '' help='Search...' +Value
+Shift+Tab: Button 'Run new task' help='Run a new task' +Invoke
+Shift+Tab: TabItem 'Details' +SelectionItem
+Shift+Tab: Button 'Fewer details' help='Switch to the short list of open apps' +Invoke
+Shift+Tab: HeaderItem 'Name' +Invoke
+Shift+Tab: DataItem 'audiohelper.exe' +Invoke +SelectionItem +ScrollItem
+Ctrl+Tab: TabItem 'Services' +SelectionItem

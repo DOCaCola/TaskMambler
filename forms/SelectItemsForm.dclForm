@@ -1,0 +1,83 @@
+{
+  "version": 10,
+  "root": {
+    "class": "TForm",
+    "name": "SelectItemsForm",
+    "properties": {
+      "BorderStyle": "Dialog",
+      "CancelButton": {
+        "$ref": "CancelButton"
+      },
+      "Caption": "Select columns",
+      "DefaultButton": {
+        "$ref": "OkButton"
+      },
+      "Geometry": {
+        "x": 200,
+        "y": 200,
+        "clientWidth": 303,
+        "clientHeight": 289
+      }
+    },
+    "components": [
+      {
+        "class": "TLabel",
+        "name": "Prompt",
+        "parent": "SelectItemsForm",
+        "properties": {
+          "Caption": "",
+          "Geometry": {
+            "x": 11,
+            "y": 11,
+            "width": 282,
+            "height": 26
+          },
+          "WordWrap": true
+        }
+      },
+      {
+        "class": "TListView",
+        "name": "Choices",
+        "parent": "SelectItemsForm",
+        "properties": {
+          "Geometry": {
+            "x": 11,
+            "y": 46,
+            "width": 282,
+            "height": 195
+          }
+        }
+      },
+      {
+        "class": "TButton",
+        "name": "OkButton",
+        "parent": "SelectItemsForm",
+        "properties": {
+          "Caption": "OK",
+          "Geometry": {
+            "x": 135,
+            "y": 255,
+            "width": 75,
+            "height": 23
+          },
+          "ModalResult": "Accepted"
+        }
+      },
+      {
+        "class": "TButton",
+        "name": "CancelButton",
+        "parent": "SelectItemsForm",
+        "properties": {
+          "Caption": "Cancel",
+          "Geometry": {
+            "x": 218,
+            "y": 255,
+            "width": 75,
+            "height": 23
+          },
+          "ModalResult": "Cancelled"
+        }
+      }
+    ]
+  }
+}

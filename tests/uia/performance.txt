@@ -1,0 +1,113 @@
+Window 'Task Mambler' +Window +Transform
+  StatusBar ''
+    ToolBar ''
+      Button 'Fewer details' help='Switch to the short list of open apps' +Invoke
+    Text 'CPU Usage: 3%'
+    Text 'Physical Memory: 60%'
+    Text 'Processes: 250'
+  Pane ''
+    Pane ''
+      Pane ''
+        Pane 'Performance'
+          Pane ''
+            Pane '' +Scroll
+              Pane '' +ScrollItem
+                Text 'Utilization'
+                Edit '3%' +Value
+                Text 'Speed'
+                Edit '2,45 GHz' +Value
+                Text 'Processes'
+                Edit '250' +Value
+                Text 'Threads'
+                Edit '7861' +Value
+                ...
+              Group 'Resource graphs' +ScrollItem
+                Pane '' +ScrollItem
+                  Text '60 seconds'
+                  Text '0'
+                Image 'CPU utilization' +Value +ScrollItem
+                Pane '' +ScrollItem
+                  Text '% Utilization'
+                  Text '100%'
+              Pane '' +ScrollItem
+                Text 'CPU'
+                Text 'Sample Processor @ 2.40GHz'
+            Pane ''
+            Pane '' +Scroll
+              ScrollBar 'Vertikale Bildlaufleiste' +RangeValue
+                Button 'Bildlauf nach oben' +Invoke
+                Thumb 'Position'
+                Button 'Seite nach unten' +Invoke
+                Button 'Bildlauf nach unten' +Invoke
+              Button 'CPU 3%' help='CPU activity' +Invoke +SelectionItem +ScrollItem
+                Pane 'CPU'
+                Text 'CPU' +Value
+                Edit '3%' +Value
+                Edit '2,45 GHz' +Value
+              Button 'Memory 9,6/16,0 GB (60%)' help='In use' +Invoke +SelectionItem +ScrollItem
+                Pane 'Memory'
+                Text 'Memory' +Value
+                Edit '9,6/16,0 GB (60%)' +Value
+              Button 'Disk 0 (C:) 8%' help='Share of time in which the disk is busy' +Invoke +SelectionItem +ScrollItem
+                Pane 'Disk'
+                Text 'Disk 0 (C:)' +Value
+                Edit 'SSD (NVMe)' +Value
+                Edit '8%' +Value
+              Button 'Disk 1 (D:) 7%' help='Share of time in which the disk is busy' +Invoke +SelectionItem +ScrollItem
+                Pane 'Disk'
+                Text 'Disk 1 (D:)' +Value
+                Edit 'HDD (SATA)' +Value
+                Edit '7%' +Value
+              Button 'Ethernet Send 46,3 Mbps Receive 108 Mbps' help='Data sent and received over this connection' +Invoke +SelectionItem +ScrollItem
+                Pane 'Network'
+                Text 'Ethernet' +Value
+                Edit 'Ethernet' +Value
+                Edit 'S: ' +Value
+                Edit '46,3 ' +Value
+                Edit 'R: ' +Value
+                Edit '108 Mbps ' +Value
+              Button 'Wi-Fi Send 19,9 Mbps Receive 46,3 Mbps' help='Data sent and received over this connection' +Invoke +SelectionItem +ScrollItem
+                Pane 'Network'
+                Text 'Wi-Fi' +Value
+                Edit 'Wi-Fi' +Value
+                Edit 'S: ' +Value
+                Edit '19,9 ' +Value
+                Edit 'R: ' +Value
+                Edit '46,3 Mbps ' +Value
+              Button 'GPU 0 0%' help='GPU activity' +Invoke +SelectionItem +ScrollItem
+                Pane 'GPU' help='GPU activity'
+                Text 'GPU 0' +Value
+                Edit 'Sample Graphics Adapter' +Value
+                Edit '0%' +Value
+                Edit '(45 °C)' +Value
+      Pane ''
+        Pane ''
+          ToolBar ''
+            Button 'Run new task' help='Run a new task' +Invoke
+            Button 'More commands' help='More commands' +Invoke
+        Edit '' help='Find by name, publisher or PID' +Value
+          Edit '' help='Search...' +Value
+          Button 'Search' help='Search' +Invoke
+    Pane ''
+    Pane ''
+      Tab 'Tab control' +Selection
+        TabItem 'Processes' +SelectionItem
+        TabItem 'Performance' +SelectionItem
+        TabItem 'App history' +SelectionItem
+        TabItem 'Startup' +SelectionItem
+        TabItem 'Users' +SelectionItem
+        TabItem 'Details' +SelectionItem
+        TabItem 'Services' +SelectionItem
+
+Start: Window 'Task Mambler' +Window +Transform
+Tab: TabItem 'Performance' +SelectionItem
+Tab: Button 'Run new task' help='Run a new task' +Invoke
+Tab: Button 'CPU 3%' help='CPU activity' +Invoke +SelectionItem +ScrollItem
+Tab: Button 'Memory 9,6/16,0 GB (60%)' help='In use' +Invoke +SelectionItem +ScrollItem
+Tab: Button 'Disk 0 (C:) 8%' help='Share of time in which the disk is busy' +Invoke +SelectionItem +ScrollItem
+Shift+Tab: Button 'Memory 9,6/16,0 GB (60%)' help='In use' +Invoke +SelectionItem +ScrollItem
+Shift+Tab: Button 'CPU 3%' help='CPU activity' +Invoke +SelectionItem +ScrollItem
+Shift+Tab: Button 'Run new task' help='Run a new task' +Invoke
+Shift+Tab: TabItem 'Performance' +SelectionItem
+Shift+Tab: Button 'Fewer details' help='Switch to the short list of open apps' +Invoke
+Ctrl+Tab: TabItem 'App history' +SelectionItem

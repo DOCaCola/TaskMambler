@@ -1,0 +1,638 @@
+{
+  "version": 10,
+  "root": {
+    "class": "TForm",
+    "name": "MainForm",
+    "properties": {
+      "ActionList": {
+        "$ref": "Actions"
+      },
+      "BackgroundColor": "Window",
+      "Caption": "Task Mambler",
+      "Geometry": {
+        "x": 200,
+        "y": 120,
+        "clientHeight": 600
+      },
+      "KeyPreview": true,
+      "MainMenu": {
+        "$ref": "MainMenu"
+      },
+      "Placement": "DefaultPosition"
+    },
+    "events": {
+      "OnKeyDown": "FormKeyDown"
+    },
+    "components": [
+      {
+        "class": "TPanel",
+        "name": "TabView",
+        "parent": "MainForm",
+        "properties": {
+          "AccessibleView": "Raw",
+          "Align": "Client",
+          "BackgroundColor": "Window",
+          "BevelOuter": "None",
+          "Geometry": {
+            "width": 640,
+            "height": 578
+          },
+          "ShowCaption": false
+        }
+      },
+      {
+        "class": "TPanel",
+        "name": "TabHost",
+        "parent": "TabView",
+        "properties": {
+          "AccessibleView": "Raw",
+          "Align": "Top",
+          "BackgroundColor": "Window",
+          "BevelOuter": "None",
+          "Geometry": {
+            "width": 640,
+            "height": 30
+          },
+          "Padding": {
+            "top": 2
+          },
+          "ShowCaption": false
+        }
+      },
+      {
+        "class": "TTabControl",
+        "name": "Tabs",
+        "parent": "TabHost",
+        "properties": {
+          "Align": "Client",
+          "Geometry": {
+            "y": 2,
+            "width": 640,
+            "height": 28
+          },
+          "MinTabWidth": 0,
+          "ShowPaneBorder": false,
+          "TabIndex": 0,
+          "Tabs": [
+            "Processes",
+            "Performance",
+            "App history",
+            "Startup",
+            "Users",
+            "Details",
+            "Services"
+          ]
+        },
+        "events": {
+          "OnChange": "PageChanged"
+        }
+      },
+      {
+        "class": "TPanel",
+        "name": "PageEdge",
+        "parent": "TabView",
+        "properties": {
+          "AccessibleView": "Raw",
+          "Align": "Left",
+          "BackgroundColor": "ControlFace",
+          "BevelOuter": "None",
+          "Geometry": {
+            "y": 30,
+            "width": 1,
+            "height": 548
+          },
+          "ShowCaption": false
+        }
+      },
+      {
+        "class": "TPanel",
+        "name": "PageArea",
+        "parent": "TabView",
+        "properties": {
+          "AccessibleView": "Raw",
+          "Align": "Client",
+          "BevelOuter": "None",
+          "Geometry": {
+            "x": 1,
+            "y": 30,
+            "width": 639,
+            "height": 548
+          },
+          "ShowCaption": false
+        }
+      },
+      {
+        "class": "TPanel",
+        "name": "ToolBarArea",
+        "parent": "PageArea",
+        "properties": {
+          "AccessibleView": "Raw",
+          "Align": "Top",
+          "BackgroundColor": "Window",
+          "BevelOuter": "None",
+          "Geometry": {
+            "width": 639,
+            "height": 32
+          },
+          "Padding": {
+            "left": 4,
+            "top": 4,
+            "right": 8,
+            "bottom": 1
+          },
+          "ShowCaption": false
+        }
+      },
+      {
+        "class": "TSearchBox",
+        "name": "SearchBox",
+        "parent": "ToolBarArea",
+        "properties": {
+          "Align": "Right",
+          "ClearButton": true,
+          "Geometry": {
+            "x": 451,
+            "y": 4,
+            "width": 180,
+            "height": 27
+          },
+          "Hint": "Find by name, publisher or PID",
+          "ShowHint": true,
+          "TextHint": "Search..."
+        },
+        "events": {
+          "OnChange": "SearchChanged"
+        }
+      },
+      {
+        "class": "TPanel",
+        "name": "CommandHost",
+        "parent": "ToolBarArea",
+        "properties": {
+          "AccessibleView": "Raw",
+          "Align": "Client",
+          "BackgroundColor": "Window",
+          "BevelOuter": "None",
+          "Geometry": {
+            "x": 4,
+            "y": 4,
+            "width": 447,
+            "height": 27
+          },
+          "ShowCaption": false
+        }
+      },
+      {
+        "class": "TNotebook",
+        "name": "Pages",
+        "parent": "PageArea",
+        "properties": {
+          "AccessibleView": "Raw",
+          "Align": "Client",
+          "Geometry": {
+            "y": 32,
+            "width": 639,
+            "height": 516
+          },
+          "TabStop": false
+        },
+        "components": [
+          {
+            "class": "TPage",
+            "name": "ProcessesPage",
+            "parent": "Pages",
+            "properties": {
+              "AccessibleView": "Raw",
+              "Caption": "Processes"
+            }
+          },
+          {
+            "class": "TPage",
+            "name": "PerformancePage",
+            "parent": "Pages",
+            "properties": {
+              "AccessibleView": "Raw",
+              "Caption": "Performance"
+            }
+          },
+          {
+            "class": "TPage",
+            "name": "AppHistoryPage",
+            "parent": "Pages",
+            "properties": {
+              "AccessibleView": "Raw",
+              "Caption": "App history"
+            }
+          },
+          {
+            "class": "TPage",
+            "name": "StartupPage",
+            "parent": "Pages",
+            "properties": {
+              "AccessibleView": "Raw",
+              "Caption": "Startup"
+            }
+          },
+          {
+            "class": "TPage",
+            "name": "UsersPage",
+            "parent": "Pages",
+            "properties": {
+              "AccessibleView": "Raw",
+              "Caption": "Users"
+            }
+          },
+          {
+            "class": "TPage",
+            "name": "DetailsPage",
+            "parent": "Pages",
+            "properties": {
+              "AccessibleView": "Raw",
+              "Caption": "Details"
+            }
+          },
+          {
+            "class": "TPage",
+            "name": "ServicesPage",
+            "parent": "Pages",
+            "properties": {
+              "AccessibleView": "Raw",
+              "Caption": "Services"
+            }
+          }
+        ]
+      },
+      {
+        "class": "TStatusBar",
+        "name": "StatusBar",
+        "parent": "MainForm",
+        "properties": {
+          "Align": "Bottom",
+          "Geometry": {
+            "y": 578,
+            "width": 640,
+            "height": 22
+          },
+          "Panels": [
+            {
+              "width": 100
+            },
+            {
+              "width": 120
+            },
+            {
+              "width": 160
+            },
+            {}
+          ],
+          "SimpleBevel": "None"
+        }
+      },
+      {
+        "class": "TTimer",
+        "name": "RefreshTimer",
+        "properties": {
+          "Enabled": false,
+          "Interval": 1000
+        },
+        "events": {
+          "OnTimer": "RefreshTimerElapsed"
+        }
+      },
+      {
+        "class": "TActionList",
+        "name": "Actions",
+        "components": [
+          {
+            "class": "TAction",
+            "name": "RefreshNowAction",
+            "properties": {
+              "Caption": "&Refresh now",
+              "Shortcut": "F5"
+            },
+            "events": {
+              "OnExecute": "RefreshNowExecuted"
+            }
+          },
+          {
+            "class": "TAction",
+            "name": "CopyAction",
+            "properties": {
+              "Caption": "&Copy",
+              "Shortcut": "Ctrl+C"
+            },
+            "events": {
+              "OnExecute": "CopyExecuted"
+            }
+          },
+          {
+            "class": "TAction",
+            "name": "NextPageAction",
+            "properties": {
+              "Caption": "Next tab",
+              "Shortcut": "Ctrl+Tab"
+            },
+            "events": {
+              "OnExecute": "NextPageExecuted"
+            }
+          },
+          {
+            "class": "TAction",
+            "name": "PreviousPageAction",
+            "properties": {
+              "Caption": "Previous tab",
+              "Shortcut": "Ctrl+Shift+Tab"
+            },
+            "events": {
+              "OnExecute": "PreviousPageExecuted"
+            }
+          },
+          {
+            "class": "TAction",
+            "name": "RunNewTaskAction",
+            "properties": {
+              "Caption": "Run &new task",
+              "Hint": "Run a new task|Starts a program"
+            },
+            "events": {
+              "OnExecute": "RunNewTaskExecuted"
+            }
+          },
+          {
+            "class": "TAction",
+            "name": "AlwaysOnTopAction",
+            "properties": {
+              "Caption": "&Always on top",
+              "Hint": "Keeps Task Mambler above other windows"
+            },
+            "events": {
+              "OnExecute": "AlwaysOnTopExecuted"
+            }
+          }
+        ]
+      },
+      {
+        "class": "TMainMenu",
+        "name": "MainMenu",
+        "components": [
+          {
+            "class": "TMenuItem",
+            "name": "FileMenu",
+            "properties": {
+              "Caption": "&File",
+              "Kind": "Submenu"
+            },
+            "components": [
+              {
+                "class": "TMenuItem",
+                "name": "RunNewTaskItem",
+                "properties": {
+                  "Action": {
+                    "$ref": "Actions.RunNewTaskAction"
+                  }
+                }
+              },
+              {
+                "class": "TMenuItem",
+                "name": "RestartAsAdministratorItem",
+                "properties": {
+                  "Caption": "Restart as &administrator",
+                  "Hint": "Restarts Task Mambler with administrator rights"
+                },
+                "events": {
+                  "OnClick": "RestartAsAdministratorClicked"
+                }
+              },
+              {
+                "class": "TMenuItem",
+                "name": "ExitItem",
+                "properties": {
+                  "Caption": "E&xit",
+                  "Hint": "Closes Task Mambler"
+                },
+                "events": {
+                  "OnClick": "ExitClicked"
+                }
+              }
+            ]
+          },
+          {
+            "class": "TMenuItem",
+            "name": "OptionsMenu",
+            "properties": {
+              "Caption": "&Options",
+              "Kind": "Submenu"
+            },
+            "components": [
+              {
+                "class": "TMenuItem",
+                "name": "AlwaysOnTopItem",
+                "properties": {
+                  "Action": {
+                    "$ref": "Actions.AlwaysOnTopAction"
+                  }
+                }
+              },
+              {
+                "class": "TMenuItem",
+                "name": "MinimizeOnUseItem",
+                "properties": {
+                  "Caption": "&Minimize on use",
+                  "Hint": "Minimizes Task Mambler when you switch to an app"
+                },
+                "events": {
+                  "OnClick": "MinimizeOnUseClicked"
+                }
+              },
+              {
+                "class": "TMenuItem",
+                "name": "HideWhenMinimizedItem",
+                "properties": {
+                  "Caption": "&Hide when minimized",
+                  "Hint": "Keeps only the notification area icon while minimized"
+                },
+                "events": {
+                  "OnClick": "HideWhenMinimizedClicked"
+                }
+              },
+              {
+                "class": "TMenuItem",
+                "name": "HistorySeparator",
+                "properties": {
+                  "Kind": "Separator"
+                }
+              },
+              {
+                "class": "TMenuItem",
+                "name": "ShowAllHistoryItem",
+                "properties": {
+                  "Caption": "Show history for all &processes",
+                  "Hint": "Includes desktop apps in App history"
+                },
+                "events": {
+                  "OnClick": "ShowAllHistoryClicked"
+                }
+              },
+              {
+                "class": "TMenuItem",
+                "name": "OptionsSeparator",
+                "properties": {
+                  "Kind": "Separator"
+                }
+              },
+              {
+                "class": "TMenuItem",
+                "name": "OptionsItem",
+                "properties": {
+                  "Caption": "Pr&eferences...",
+                  "Hint": "Changes Task Mambler's settings"
+                },
+                "events": {
+                  "OnClick": "OptionsClicked"
+                }
+              }
+            ]
+          },
+          {
+            "class": "TMenuItem",
+            "name": "ViewMenu",
+            "properties": {
+              "Caption": "&View",
+              "Kind": "Submenu"
+            },
+            "components": [
+              {
+                "class": "TMenuItem",
+                "name": "RefreshNowItem",
+                "properties": {
+                  "Caption": "&Refresh now",
+                  "Hint": "Reads all values now, even while updates are paused"
+                },
+                "events": {
+                  "OnClick": "RefreshNowClicked"
+                }
+              },
+              {
+                "class": "TMenuItem",
+                "name": "UpdateSpeedMenu",
+                "properties": {
+                  "Caption": "&Update speed",
+                  "Hint": "Sets the time between two refreshes",
+                  "Kind": "Submenu"
+                },
+                "components": [
+                  {
+                    "class": "TMenuItem",
+                    "name": "SpeedHighItem",
+                    "properties": {
+                      "Caption": "&High",
+                      "Hint": "Refreshes every half second",
+                      "RadioItem": true
+                    },
+                    "events": {
+                      "OnClick": "UpdateSpeedClicked"
+                    }
+                  },
+                  {
+                    "class": "TMenuItem",
+                    "name": "SpeedNormalItem",
+                    "properties": {
+                      "Caption": "&Normal",
+                      "Hint": "Refreshes once a second",
+                      "RadioItem": true
+                    },
+                    "events": {
+                      "OnClick": "UpdateSpeedClicked"
+                    }
+                  },
+                  {
+                    "class": "TMenuItem",
+                    "name": "SpeedLowItem",
+                    "properties": {
+                      "Caption": "&Low",
+                      "Hint": "Refreshes every four seconds",
+                      "RadioItem": true
+                    },
+                    "events": {
+                      "OnClick": "UpdateSpeedClicked"
+                    }
+                  },
+                  {
+                    "class": "TMenuItem",
+                    "name": "SpeedPausedItem",
+                    "properties": {
+                      "Caption": "&Paused",
+                      "Hint": "Refreshes only when you choose Refresh now",
+                      "RadioItem": true
+                    },
+                    "events": {
+                      "OnClick": "UpdateSpeedClicked"
+                    }
+                  }
+                ]
+              },
+              {
+                "class": "TMenuItem",
+                "name": "ViewSeparator",
+                "properties": {
+                  "Kind": "Separator"
+                }
+              },
+              {
+                "class": "TMenuItem",
+                "name": "GroupByTypeItem",
+                "properties": {
+                  "Caption": "&Group by type",
+                  "Hint": "Groups the processes into apps, background processes and Windows processes"
+                },
+                "events": {
+                  "OnClick": "GroupByTypeClicked"
+                }
+              },
+              {
+                "class": "TMenuItem",
+                "name": "ExpandAllItem",
+                "properties": {
+                  "Caption": "&Expand all",
+                  "Hint": "Expands every group on the current tab"
+                },
+                "events": {
+                  "OnClick": "ExpandAllClicked"
+                }
+              },
+              {
+                "class": "TMenuItem",
+                "name": "CollapseAllItem",
+                "properties": {
+                  "Caption": "&Collapse all",
+                  "Hint": "Collapses every group on the current tab"
+                },
+                "events": {
+                  "OnClick": "CollapseAllClicked"
+                }
+              },
+              {
+                "class": "TMenuItem",
+                "name": "StatusBarSeparator",
+                "properties": {
+                  "Kind": "Separator"
+                }
+              },
+              {
+                "class": "TMenuItem",
+                "name": "StatusBarItem",
+                "properties": {
+                  "Caption": "Status &bar",
+                  "Hint": "Shows or hides the status bar"
+                },
+                "events": {
+                  "OnClick": "StatusBarClicked"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

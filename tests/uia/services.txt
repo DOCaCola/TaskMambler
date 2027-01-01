@@ -1,0 +1,100 @@
+Window 'Task Mambler' +Window +Transform
+  StatusBar ''
+    ToolBar ''
+      Button 'Fewer details' help='Switch to the short list of open apps' +Invoke
+    Text 'CPU Usage: 3%'
+    Text 'Physical Memory: 60%'
+    Text 'Processes: 250'
+  Pane ''
+    Pane ''
+      Pane ''
+        Pane 'Services'
+          Pane ''
+            DataGrid 'Services' +Selection +Scroll +Grid +Table +ItemContainer
+              ScrollBar 'Vertikale Bildlaufleiste' +RangeValue
+                Button 'Bildlauf nach oben' +Invoke
+                Thumb 'Position'
+                Button 'Seite nach unten' +Invoke
+                Button 'Bildlauf nach unten' +Invoke
+              Header 'Headersteuerelement'
+                HeaderItem 'Name' help='Short name Windows uses for the service' +Invoke
+                HeaderItem 'PID' help='Process that runs the service' +Invoke
+                HeaderItem 'Description' help='Display name of the service' +Invoke
+                HeaderItem 'Status' help='Whether the service is running' +Invoke
+                HeaderItem 'Group' help='Service host group the service belongs to' +Invoke
+              DataItem 'AudioSrv' +Invoke +SelectionItem +ScrollItem
+                Text 'Name' +Value +GridItem +TableItem
+                Text 'PID' +Value +GridItem +TableItem
+                Text 'Description' +Value +GridItem +TableItem
+                Text 'Status' +Value +GridItem +TableItem
+                Text 'Group' +Value +GridItem +TableItem
+              DataItem 'AudioSrv_1' +Invoke +SelectionItem +ScrollItem
+                Text 'Name' +Value +GridItem +TableItem
+                Text 'PID' +Value +GridItem +TableItem
+                Text 'Description' +Value +GridItem +TableItem
+                Text 'Status' +Value +GridItem +TableItem
+                Text 'Group' +Value +GridItem +TableItem
+              DataItem 'AudioSrv_2' +Invoke +SelectionItem +ScrollItem
+                Text 'Name' +Value +GridItem +TableItem
+                Text 'PID' +Value +GridItem +TableItem
+                Text 'Description' +Value +GridItem +TableItem
+                Text 'Status' +Value +GridItem +TableItem
+                Text 'Group' +Value +GridItem +TableItem
+              DataItem 'AudioSrv_3' +Invoke +SelectionItem +ScrollItem
+                Text 'Name' +Value +GridItem +TableItem
+                Text 'PID' +Value +GridItem +TableItem
+                Text 'Description' +Value +GridItem +TableItem
+                Text 'Status' +Value +GridItem +TableItem
+                Text 'Group' +Value +GridItem +TableItem
+              DataItem 'AudioSrv_4' +Invoke +SelectionItem +ScrollItem
+                Text 'Name' +Value +GridItem +TableItem
+                Text 'PID' +Value +GridItem +TableItem
+                Text 'Description' +Value +GridItem +TableItem
+                Text 'Status' +Value +GridItem +TableItem
+                Text 'Group' +Value +GridItem +TableItem
+              DataItem 'AudioSrv_5' +Invoke +SelectionItem +ScrollItem
+                Text 'Name' +Value +GridItem +TableItem
+                Text 'PID' +Value +GridItem +TableItem
+                Text 'Description' +Value +GridItem +TableItem
+                Text 'Status' +Value +GridItem +TableItem
+                Text 'Group' +Value +GridItem +TableItem
+              ...
+            Pane ''
+            Pane ''
+      Pane ''
+        Pane ''
+          ToolBar ''
+            Button 'Run new task' help='Run a new task' +Invoke
+            Separator ''
+            Button 'Start' help='Start the selected service' +Invoke
+            Button 'Stop' help='Stop the selected service' +Invoke
+            Button 'Restart' help='Restart the selected service' +Invoke
+            Separator ''
+            Button 'Open Services' help='Open the Services console of Windows' +Invoke
+            Button 'More commands' help='More commands' +Invoke
+        Edit '' help='Find by name, publisher or PID' +Value
+          Edit '' help='Search...' +Value
+          Button 'Search' help='Search' +Invoke
+    Pane ''
+    Pane ''
+      Tab 'Tab control' +Selection
+        TabItem 'Processes' +SelectionItem
+        TabItem 'Performance' +SelectionItem
+        TabItem 'App history' +SelectionItem
+        TabItem 'Startup' +SelectionItem
+        TabItem 'Users' +SelectionItem
+        TabItem 'Details' +SelectionItem
+        TabItem 'Services' +SelectionItem
+
+Start: DataItem 'AudioSrv' +Invoke +SelectionItem +ScrollItem
+Tab: HeaderItem 'Name' help='Short name Windows uses for the service' +Invoke
+Tab: Button 'Fewer details' help='Switch to the short list of open apps' +Invoke
+Tab: TabItem 'Services' +SelectionItem
+Tab: Button 'Run new task' help='Run a new task' +Invoke
+Tab: Edit '' help='Search...' +Value
+Shift+Tab: Button 'Run new task' help='Run a new task' +Invoke
+Shift+Tab: TabItem 'Services' +SelectionItem
+Shift+Tab: Button 'Fewer details' help='Switch to the short list of open apps' +Invoke
+Shift+Tab: HeaderItem 'Name' help='Short name Windows uses for the service' +Invoke
+Shift+Tab: DataItem 'AudioSrv' +Invoke +SelectionItem +ScrollItem
+Ctrl+Tab: TabItem 'Processes' +SelectionItem

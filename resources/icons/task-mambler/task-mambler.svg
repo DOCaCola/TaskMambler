@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="border" x1="0" y1="32" x2="0" y2="224" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#11679A"/>
+      <stop offset="1" stop-color="#064C73"/>
+    </linearGradient>
+    <linearGradient id="fill" x1="0" y1="80" x2="0" y2="208" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#36A6AB"/>
+      <stop offset="1" stop-color="#1F8397"/>
+    </linearGradient>
+    <clipPath id="screen">
+      <rect x="16" y="48" width="224" height="160"/>
+    </clipPath>
+  </defs>
+  <rect x="0" y="32" width="256" height="192" rx="12" fill="url(#border)"/>
+  <rect x="16" y="48" width="224" height="160" fill="#07425E"/>
+  <g clip-path="url(#screen)">
+    <g fill="#0C4D6B"><rect x="48" y="48" width="1" height="160"/><rect x="80" y="48" width="1" height="160"/><rect x="112" y="48" width="1" height="160"/><rect x="144" y="48" width="1" height="160"/><rect x="176" y="48" width="1" height="160"/><rect x="208" y="48" width="1" height="160"/><rect x="16" y="80" width="224" height="1"/><rect x="16" y="112" width="224" height="1"/><rect x="16" y="144" width="224" height="1"/><rect x="16" y="176" width="224" height="1"/></g>
+    <polygon points="16,208 16,153.12 35.152,151.36 48.8384,165.36 56.656,154.16 72.8736,71.904 88.7104,101.408 97.1104,127.024 119.981,126.384 129.77,142.752 136.019,144.048 144.218,175.696 155.373,166.432 166.125,162.784 179.789,90.64 190.944,144.688 203.443,138.448 221.632,152.656 240,154.08 240,208" fill="url(#fill)"/>
+    <polyline points="16,153.12 35.152,151.36 48.8384,165.36 56.656,154.16 72.8736,71.904 88.7104,101.408 97.1104,127.024 119.981,126.384 129.77,142.752 136.019,144.048 144.218,175.696 155.373,166.432 166.125,162.784 179.789,90.64 190.944,144.688 203.443,138.448 221.632,152.656 240,154.08" fill="none" stroke="#8BFAE4" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -1,0 +1,674 @@
+{
+  "version": 10,
+  "root": {
+    "class": "TForm",
+    "name": "OptionsForm",
+    "properties": {
+      "BorderStyle": "Dialog",
+      "CancelButton": {
+        "$ref": "CancelButton"
+      },
+      "Caption": "Preferences",
+      "DefaultButton": {
+        "$ref": "OkButton"
+      },
+      "Geometry": {
+        "x": 200,
+        "y": 200,
+        "clientWidth": 400,
+        "clientHeight": 400
+      },
+      "KeyPreview": true
+    },
+    "events": {
+      "OnActivate": "RefreshRegistrations",
+      "OnKeyDown": "FormKeyDown"
+    },
+    "components": [
+      {
+        "class": "TPageControl",
+        "name": "Pages",
+        "parent": "OptionsForm",
+        "properties": {
+          "Geometry": {
+            "x": 7,
+            "y": 7,
+            "width": 386,
+            "height": 356
+          }
+        },
+        "components": [
+          {
+            "class": "TTabSheet",
+            "name": "GeneralPage",
+            "parent": "Pages",
+            "properties": {
+              "Caption": "General"
+            },
+            "components": [
+              {
+                "class": "TGroupBox",
+                "name": "StartGroup",
+                "parent": "Pages.GeneralPage",
+                "properties": {
+                  "Caption": "Startup and refresh",
+                  "Geometry": {
+                    "x": 6,
+                    "y": 6,
+                    "width": 366,
+                    "height": 79
+                  }
+                },
+                "components": [
+                  {
+                    "class": "TLabel",
+                    "name": "DefaultPageLabel",
+                    "parent": "Pages.GeneralPage.StartGroup",
+                    "properties": {
+                      "Caption": "&Default start page:",
+                      "Geometry": {
+                        "x": 10,
+                        "y": 25,
+                        "width": 155,
+                        "height": 13
+                      }
+                    }
+                  },
+                  {
+                    "class": "TComboBox",
+                    "name": "DefaultPageCombo",
+                    "parent": "Pages.GeneralPage.StartGroup",
+                    "properties": {
+                      "Geometry": {
+                        "x": 170,
+                        "y": 21,
+                        "width": 186
+                      }
+                    },
+                    "events": {
+                      "OnSelectionChange": "ChoiceChanged"
+                    }
+                  },
+                  {
+                    "class": "TLabel",
+                    "name": "UpdateSpeedLabel",
+                    "parent": "Pages.GeneralPage.StartGroup",
+                    "properties": {
+                      "Caption": "&Real time update speed:",
+                      "Geometry": {
+                        "x": 10,
+                        "y": 53,
+                        "width": 155,
+                        "height": 13
+                      }
+                    }
+                  },
+                  {
+                    "class": "TComboBox",
+                    "name": "UpdateSpeedCombo",
+                    "parent": "Pages.GeneralPage.StartGroup",
+                    "properties": {
+                      "Geometry": {
+                        "x": 170,
+                        "y": 49,
+                        "width": 186
+                      }
+                    },
+                    "events": {
+                      "OnSelectionChange": "ChoiceChanged"
+                    }
+                  }
+                ]
+              },
+              {
+                "class": "TGroupBox",
+                "name": "WindowGroup",
+                "parent": "Pages.GeneralPage",
+                "properties": {
+                  "Caption": "Window management",
+                  "Geometry": {
+                    "x": 6,
+                    "y": 92,
+                    "width": 366,
+                    "height": 87
+                  }
+                },
+                "components": [
+                  {
+                    "class": "TCheckBox",
+                    "name": "AlwaysOnTopBox",
+                    "parent": "Pages.GeneralPage.WindowGroup",
+                    "properties": {
+                      "Caption": "Always on &top",
+                      "Geometry": {
+                        "x": 10,
+                        "y": 19,
+                        "width": 346,
+                        "height": 17
+                      }
+                    },
+                    "events": {
+                      "OnChange": "OptionChanged"
+                    }
+                  },
+                  {
+                    "class": "TCheckBox",
+                    "name": "MinimizeOnUseBox",
+                    "parent": "Pages.GeneralPage.WindowGroup",
+                    "properties": {
+                      "Caption": "&Minimize on use",
+                      "Geometry": {
+                        "x": 10,
+                        "y": 41,
+                        "width": 346,
+                        "height": 17
+                      }
+                    },
+                    "events": {
+                      "OnChange": "OptionChanged"
+                    }
+                  },
+                  {
+                    "class": "TCheckBox",
+                    "name": "HideWhenMinimizedBox",
+                    "parent": "Pages.GeneralPage.WindowGroup",
+                    "properties": {
+                      "Caption": "&Hide when minimized",
+                      "Geometry": {
+                        "x": 10,
+                        "y": 63,
+                        "width": 346,
+                        "height": 17
+                      }
+                    },
+                    "events": {
+                      "OnChange": "OptionChanged"
+                    }
+                  }
+                ]
+              },
+              {
+                "class": "TGroupBox",
+                "name": "ConfirmGroup",
+                "parent": "Pages.GeneralPage",
+                "properties": {
+                  "Caption": "Confirmations",
+                  "Geometry": {
+                    "x": 6,
+                    "y": 186,
+                    "width": 366,
+                    "height": 43
+                  }
+                },
+                "components": [
+                  {
+                    "class": "TCheckBox",
+                    "name": "ConfirmEfficiencyBox",
+                    "parent": "Pages.GeneralPage.ConfirmGroup",
+                    "properties": {
+                      "Caption": "As&k me before applying Efficiency mode",
+                      "Geometry": {
+                        "x": 10,
+                        "y": 19,
+                        "width": 346,
+                        "height": 17
+                      }
+                    },
+                    "events": {
+                      "OnChange": "OptionChanged"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "class": "TTabSheet",
+            "name": "DisplayPage",
+            "parent": "Pages",
+            "properties": {
+              "Caption": "Display"
+            },
+            "components": [
+              {
+                "class": "TGroupBox",
+                "name": "AppearanceGroup",
+                "parent": "Pages.DisplayPage",
+                "properties": {
+                  "Caption": "Appearance",
+                  "Geometry": {
+                    "x": 6,
+                    "y": 6,
+                    "width": 366,
+                    "height": 76
+                  }
+                },
+                "components": [
+                  {
+                    "class": "TLabel",
+                    "name": "AppThemeLabel",
+                    "parent": "Pages.DisplayPage.AppearanceGroup",
+                    "properties": {
+                      "Caption": "App th&eme:",
+                      "Geometry": {
+                        "x": 10,
+                        "y": 25,
+                        "width": 155,
+                        "height": 13
+                      }
+                    }
+                  },
+                  {
+                    "class": "TComboBox",
+                    "name": "AppThemeCombo",
+                    "parent": "Pages.DisplayPage.AppearanceGroup",
+                    "properties": {
+                      "Geometry": {
+                        "x": 170,
+                        "y": 21,
+                        "width": 186
+                      }
+                    },
+                    "events": {
+                      "OnSelectionChange": "ChoiceChanged"
+                    }
+                  },
+                  {
+                    "class": "TCheckBox",
+                    "name": "SmoothGraphsBox",
+                    "parent": "Pages.DisplayPage.AppearanceGroup",
+                    "properties": {
+                      "Caption": "Smooth &graphs",
+                      "Geometry": {
+                        "x": 10,
+                        "y": 52,
+                        "width": 346,
+                        "height": 17
+                      }
+                    },
+                    "events": {
+                      "OnChange": "OptionChanged"
+                    }
+                  }
+                ]
+              },
+              {
+                "class": "TGroupBox",
+                "name": "ListsGroup",
+                "parent": "Pages.DisplayPage",
+                "properties": {
+                  "Caption": "Process lists",
+                  "Geometry": {
+                    "x": 6,
+                    "y": 89,
+                    "width": 366,
+                    "height": 131
+                  }
+                },
+                "components": [
+                  {
+                    "class": "TCheckBox",
+                    "name": "FullAccountNameBox",
+                    "parent": "Pages.DisplayPage.ListsGroup",
+                    "properties": {
+                      "Caption": "Show full account &name",
+                      "Geometry": {
+                        "x": 10,
+                        "y": 19,
+                        "width": 346,
+                        "height": 17
+                      }
+                    },
+                    "events": {
+                      "OnChange": "OptionChanged"
+                    }
+                  },
+                  {
+                    "class": "TCheckBox",
+                    "name": "CpuFractionsBox",
+                    "parent": "Pages.DisplayPage.ListsGroup",
+                    "properties": {
+                      "Caption": "Show &fractional CPU usage in Details",
+                      "Geometry": {
+                        "x": 10,
+                        "y": 41,
+                        "width": 346,
+                        "height": 17
+                      }
+                    },
+                    "events": {
+                      "OnChange": "OptionChanged"
+                    }
+                  },
+                  {
+                    "class": "TCheckBox",
+                    "name": "NewProcessesBox",
+                    "parent": "Pages.DisplayPage.ListsGroup",
+                    "properties": {
+                      "Caption": "&Highlight new processes in Details",
+                      "Geometry": {
+                        "x": 10,
+                        "y": 63,
+                        "width": 346,
+                        "height": 17
+                      }
+                    },
+                    "events": {
+                      "OnChange": "OptionChanged"
+                    }
+                  },
+                  {
+                    "class": "TCheckBox",
+                    "name": "ExitedProcessesBox",
+                    "parent": "Pages.DisplayPage.ListsGroup",
+                    "properties": {
+                      "Caption": "Show e&xited processes in Details",
+                      "Geometry": {
+                        "x": 10,
+                        "y": 85,
+                        "width": 346,
+                        "height": 17
+                      }
+                    },
+                    "events": {
+                      "OnChange": "OptionChanged"
+                    }
+                  },
+                  {
+                    "class": "TCheckBox",
+                    "name": "AllProcessHistoryBox",
+                    "parent": "Pages.DisplayPage.ListsGroup",
+                    "properties": {
+                      "Caption": "Show history for all &processes",
+                      "Geometry": {
+                        "x": 10,
+                        "y": 107,
+                        "width": 346,
+                        "height": 17
+                      }
+                    },
+                    "events": {
+                      "OnChange": "OptionChanged"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "class": "TTabSheet",
+            "name": "AdvancedPage",
+            "parent": "Pages",
+            "properties": {
+              "Caption": "Advanced"
+            },
+            "events": {
+              "OnShow": "RefreshRegistrations"
+            },
+            "components": [
+              {
+                "class": "TGroupBox",
+                "name": "LiveDumpGroup",
+                "parent": "Pages.AdvancedPage",
+                "properties": {
+                  "Caption": "Live kernel memory dumps",
+                  "Geometry": {
+                    "x": 6,
+                    "y": 6,
+                    "width": 366,
+                    "height": 109
+                  }
+                },
+                "components": [
+                  {
+                    "class": "TCheckBox",
+                    "name": "AbortDumpBox",
+                    "parent": "Pages.AdvancedPage.LiveDumpGroup",
+                    "properties": {
+                      "Caption": "A&bort if insufficient memory",
+                      "Geometry": {
+                        "x": 10,
+                        "y": 19,
+                        "width": 346,
+                        "height": 17
+                      }
+                    },
+                    "events": {
+                      "OnChange": "OptionChanged"
+                    }
+                  },
+                  {
+                    "class": "TCheckBox",
+                    "name": "HypervisorPagesBox",
+                    "parent": "Pages.AdvancedPage.LiveDumpGroup",
+                    "properties": {
+                      "Caption": "Capture h&ypervisor pages",
+                      "Geometry": {
+                        "x": 10,
+                        "y": 41,
+                        "width": 346,
+                        "height": 17
+                      }
+                    },
+                    "events": {
+                      "OnChange": "OptionChanged"
+                    }
+                  },
+                  {
+                    "class": "TCheckBox",
+                    "name": "NonEssentialPagesBox",
+                    "parent": "Pages.AdvancedPage.LiveDumpGroup",
+                    "properties": {
+                      "Caption": "Include &nonessential pages",
+                      "Geometry": {
+                        "x": 26,
+                        "y": 63,
+                        "width": 330,
+                        "height": 17
+                      }
+                    },
+                    "events": {
+                      "OnChange": "OptionChanged"
+                    }
+                  },
+                  {
+                    "class": "TCheckBox",
+                    "name": "UserPagesBox",
+                    "parent": "Pages.AdvancedPage.LiveDumpGroup",
+                    "properties": {
+                      "Caption": "Capture &user pages",
+                      "Geometry": {
+                        "x": 10,
+                        "y": 85,
+                        "width": 346,
+                        "height": 17
+                      }
+                    },
+                    "events": {
+                      "OnChange": "OptionChanged"
+                    }
+                  }
+                ]
+              },
+              {
+                "class": "TGroupBox",
+                "name": "DefaultGroup",
+                "parent": "Pages.AdvancedPage",
+                "properties": {
+                  "Caption": "Default Task Manager",
+                  "Geometry": {
+                    "x": 6,
+                    "y": 123,
+                    "width": 366,
+                    "height": 94
+                  }
+                },
+                "components": [
+                  {
+                    "class": "TLabel",
+                    "name": "DefaultStatus",
+                    "parent": "Pages.AdvancedPage.DefaultGroup",
+                    "properties": {
+                      "Layout": "Center",
+                      "WordWrap": true,
+                      "Geometry": {
+                        "x": 10,
+                        "y": 15,
+                        "width": 346,
+                        "height": 17
+                      }
+                    }
+                  },
+                  {
+                    "class": "TLabel",
+                    "name": "DefaultDescription",
+                    "parent": "Pages.AdvancedPage.DefaultGroup",
+                    "properties": {
+                      "Layout": "Center",
+                      "WordWrap": true,
+                      "Geometry": {
+                        "x": 10,
+                        "y": 34,
+                        "width": 346,
+                        "height": 17
+                      }
+                    }
+                  },
+                  {
+                    "class": "TButton",
+                    "name": "ChangeDefaultButton",
+                    "parent": "Pages.AdvancedPage.DefaultGroup",
+                    "properties": {
+                      "ElevationRequired": true,
+                      "Enabled": false,
+                      "Geometry": {
+                        "x": 10,
+                        "y": 59,
+                        "width": 204,
+                        "height": 23
+                      }
+                    },
+                    "events": {
+                      "OnClick": "DefaultClicked"
+                    }
+                  }
+                ]
+              },
+              {
+                "class": "TGroupBox",
+                "name": "AdministratorGroup",
+                "parent": "Pages.AdvancedPage",
+                "properties": {
+                  "Caption": "Administrator rights",
+                  "Geometry": {
+                    "x": 6,
+                    "y": 225,
+                    "width": 366,
+                    "height": 90
+                  }
+                },
+                "components": [
+                  {
+                    "class": "TCheckBox",
+                    "name": "AdministratorStartBox",
+                    "parent": "Pages.AdvancedPage.AdministratorGroup",
+                    "properties": {
+                      "Caption": "Al&ways start as administrator",
+                      "Geometry": {
+                        "x": 10,
+                        "y": 19,
+                        "width": 346,
+                        "height": 17
+                      }
+                    },
+                    "events": {
+                      "OnChange": "AdministratorStartChanged"
+                    }
+                  },
+                  {
+                    "class": "TLabel",
+                    "name": "AdministratorStartStatus",
+                    "parent": "Pages.AdvancedPage.AdministratorGroup",
+                    "properties": {
+                      "WordWrap": true,
+                      "Geometry": {
+                        "x": 26,
+                        "y": 39,
+                        "width": 330,
+                        "height": 43
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "class": "TButton",
+        "name": "ResetButton",
+        "parent": "OptionsForm",
+        "properties": {
+          "Caption": "Re&set all settings",
+          "Geometry": {
+            "x": 7,
+            "y": 370,
+            "width": 110,
+            "height": 23
+          }
+        },
+        "events": {
+          "OnClick": "ResetClicked"
+        }
+      },
+      {
+        "class": "TButton",
+        "name": "OkButton",
+        "parent": "OptionsForm",
+        "properties": {
+          "Caption": "OK",
+          "Geometry": {
+            "x": 156,
+            "y": 370,
+            "width": 75,
+            "height": 23
+          },
+          "ModalResult": "Accepted"
+        }
+      },
+      {
+        "class": "TButton",
+        "name": "CancelButton",
+        "parent": "OptionsForm",
+        "properties": {
+          "Caption": "Cancel",
+          "Geometry": {
+            "x": 237,
+            "y": 370,
+            "width": 75,
+            "height": 23
+          },
+          "ModalResult": "Cancelled"
+        }
+      },
+      {
+        "class": "TButton",
+        "name": "ApplyButton",
+        "parent": "OptionsForm",
+        "properties": {
+          "Caption": "&Apply",
+          "Geometry": {
+            "x": 318,
+            "y": 370,
+            "width": 75,
+            "height": 23
+          }
+        },
+        "events": {
+          "OnClick": "ApplyClicked"
+        }
+      }
+    ]
+  }
+}

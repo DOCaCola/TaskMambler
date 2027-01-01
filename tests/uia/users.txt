@@ -1,0 +1,79 @@
+Window 'Task Mambler' +Window +Transform
+  StatusBar ''
+    ToolBar ''
+      Button 'Fewer details' help='Switch to the short list of open apps' +Invoke
+    Text 'CPU Usage: 3%'
+    Text 'Physical Memory: 60%'
+    Text 'Processes: 250'
+  Pane ''
+    Pane ''
+      Pane ''
+        Pane 'Users'
+          Pane ''
+            Pane 'View' help='View'
+              ScrollBar '' +RangeValue
+              Header 'Column header' help='Column header'
+                HeaderItem 'User Sorted (ascending)' +Invoke
+                HeaderItem 'Status' +Invoke
+                HeaderItem 'CPU' help='Share of the processor time of all cores' +Invoke
+                  Edit '3%' +Value
+                HeaderItem 'Memory' help='Physical memory that running processes occupy' +Invoke
+                  Edit '60%' +Value
+                HeaderItem 'Disk' help='Data read and written on all disks' +Invoke
+                  Edit '7%' +Value
+                HeaderItem 'Network' help='Data sent and received over the network' +Invoke
+                  Edit '17%' +Value
+                HeaderItem 'GPU' help='Use of the busiest GPU engine' +Invoke
+                  Edit '0%' +Value
+              DataGrid 'List of items' +Selection +Scroll +Grid +Table +ItemContainer
+                TreeItem 'Alex (111)' +ExpandCollapse +SelectionItem +ScrollItem +ItemContainer
+                  Edit 'User' +Value +GridItem +TableItem +ScrollItem
+                  Edit 'Status' +Value +GridItem +TableItem +ScrollItem
+                  Edit 'CPU' +Value +GridItem +TableItem +ScrollItem
+                  Edit 'Memory' +Value +GridItem +TableItem +ScrollItem
+                  Edit 'Disk' +Value +GridItem +TableItem +ScrollItem
+                  Edit 'Network' +Value +GridItem +TableItem +ScrollItem
+                  Edit 'GPU' +Value +GridItem +TableItem +ScrollItem
+                TreeItem 'Sam' +ExpandCollapse +SelectionItem +ScrollItem
+                  Edit 'User' +Value +GridItem +TableItem +ScrollItem
+                  Edit 'Status' +Value +GridItem +TableItem +ScrollItem
+                  Edit 'CPU' +Value +GridItem +TableItem +ScrollItem
+                  Edit 'Memory' +Value +GridItem +TableItem +ScrollItem
+                  Edit 'Disk' +Value +GridItem +TableItem +ScrollItem
+                  Edit 'Network' +Value +GridItem +TableItem +ScrollItem
+                  Edit 'GPU' +Value +GridItem +TableItem +ScrollItem
+            Pane ''
+      Pane ''
+        Pane ''
+          ToolBar ''
+            Button 'Run new task' help='Run a new task' +Invoke
+            Separator ''
+            Button 'Disconnect' help='Disconnect the user and keep the session running' +Invoke
+            Button 'Manage user accounts' help='Open the user account settings of Windows' +Invoke
+            Button 'More commands' help='More commands' +Invoke
+        Edit '' help='Find by name, publisher or PID' +Value
+          Edit '' help='Search...' +Value
+          Button 'Search' help='Search' +Invoke
+    Pane ''
+    Pane ''
+      Tab 'Tab control' +Selection
+        TabItem 'Processes' +SelectionItem
+        TabItem 'Performance' +SelectionItem
+        TabItem 'App history' +SelectionItem
+        TabItem 'Startup' +SelectionItem
+        TabItem 'Users' +SelectionItem
+        TabItem 'Details' +SelectionItem
+        TabItem 'Services' +SelectionItem
+
+Start: DataGrid 'List of items' +Selection +Scroll +Grid +Table +ItemContainer
+Tab: HeaderItem 'User Sorted (ascending)' +Invoke
+Tab: Button 'Fewer details' help='Switch to the short list of open apps' +Invoke
+Tab: TabItem 'Users' +SelectionItem
+Tab: Button 'Run new task' help='Run a new task' +Invoke
+Tab: Edit '' help='Search...' +Value
+Shift+Tab: Button 'Run new task' help='Run a new task' +Invoke
+Shift+Tab: TabItem 'Users' +SelectionItem
+Shift+Tab: Button 'Fewer details' help='Switch to the short list of open apps' +Invoke
+Shift+Tab: HeaderItem 'User Sorted (ascending)' +Invoke
+Shift+Tab: DataGrid 'List of items' +Selection +Scroll +Grid +Table +ItemContainer
+Ctrl+Tab: TabItem 'Details' +SelectionItem

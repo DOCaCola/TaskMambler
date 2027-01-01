@@ -1,0 +1,30 @@
+Window 'Task Mambler' +Window +Transform
+  Pane ''
+    List '' +Selection +Scroll +ItemContainer
+      ListItem 'Code Editor' +SelectionItem +ScrollItem
+      ListItem 'Image Viewer' +SelectionItem +ScrollItem
+      ListItem 'Mail Client' +SelectionItem +ScrollItem
+      ListItem 'Music Player' +SelectionItem +ScrollItem
+      ListItem 'Terminal' +SelectionItem +ScrollItem
+      ListItem 'Text Editor' +SelectionItem +ScrollItem
+      ListItem 'Web Browser' +SelectionItem +ScrollItem
+      ListItem 'Windows Explorer' +SelectionItem +ScrollItem
+  Pane ''
+    Pane ''
+      ToolBar ''
+        Button 'More details' help='Switch to the full window with all pages' +Invoke
+        Separator ''
+        Button 'End task' help='End the selected process' +Invoke
+
+Start: List '' +Selection +Scroll +ItemContainer
+Tab: Button 'More details' help='Switch to the full window with all pages' +Invoke
+Tab: List '' +Selection +Scroll +ItemContainer
+Tab: Button 'More details' help='Switch to the full window with all pages' +Invoke
+Tab: List '' +Selection +Scroll +ItemContainer
+Tab: Button 'More details' help='Switch to the full window with all pages' +Invoke
+Shift+Tab: List '' +Selection +Scroll +ItemContainer
+Shift+Tab: Button 'More details' help='Switch to the full window with all pages' +Invoke
+Shift+Tab: List '' +Selection +Scroll +ItemContainer
+Shift+Tab: Button 'More details' help='Switch to the full window with all pages' +Invoke
+Shift+Tab: List '' +Selection +Scroll +ItemContainer
+Ctrl+Tab: List '' +Selection +Scroll +ItemContainer

@@ -1,0 +1,106 @@
+Window 'Task Mambler' +Window +Transform
+  StatusBar ''
+    ToolBar ''
+      Button 'Fewer details' help='Switch to the short list of open apps' +Invoke
+    Text 'CPU Usage: 3%'
+    Text 'Physical Memory: 60%'
+    Text 'Processes: 250'
+  Pane ''
+    Pane ''
+      Pane ''
+        Pane 'App history'
+          Pane ''
+            Text 'Delete usage history'
+              Hyperlink 'Delete usage history' +Invoke
+            Pane ''
+              Text 'Usage recorded since 01.11.2026 for your account.'
+            Pane 'View' help='View'
+              ScrollBar '' +RangeValue
+              Header 'Column header' help='Column header'
+                HeaderItem 'Name Sorted (ascending)' +Invoke
+                HeaderItem 'CPU time' help='Processor time the app has used' +Invoke
+                HeaderItem 'Network' help='Data the app has sent and received' +Invoke
+                HeaderItem 'Metered network' help='Data the app has sent and received on metered connections' +Invoke
+                HeaderItem 'Tile updates' help='Data received for the app's tile and its notifications' +Invoke
+              DataGrid 'List of items' +Selection +Scroll +Grid +Table +ItemContainer
+                TreeItem 'Alarms & Clock' +ExpandCollapse +SelectionItem +ScrollItem
+                  Edit 'Name' +Value +GridItem +TableItem +ScrollItem
+                  Edit 'CPU time' +Value +GridItem +TableItem +ScrollItem
+                  Edit 'Network' +Value +GridItem +TableItem +ScrollItem
+                  Edit 'Metered network' +Value +GridItem +TableItem +ScrollItem
+                  Edit 'Tile updates' +Value +GridItem +TableItem +ScrollItem
+                TreeItem 'Calculator' +ExpandCollapse +SelectionItem +ScrollItem
+                  Edit 'Name' +Value +GridItem +TableItem +ScrollItem
+                  Edit 'CPU time' +Value +GridItem +TableItem +ScrollItem
+                  Edit 'Network' +Value +GridItem +TableItem +ScrollItem
+                  Edit 'Metered network' +Value +GridItem +TableItem +ScrollItem
+                  Edit 'Tile updates' +Value +GridItem +TableItem +ScrollItem
+                TreeItem 'Camera' +ExpandCollapse +SelectionItem +ScrollItem
+                  Edit 'Name' +Value +GridItem +TableItem +ScrollItem
+                  Edit 'CPU time' +Value +GridItem +TableItem +ScrollItem
+                  Edit 'Network' +Value +GridItem +TableItem +ScrollItem
+                  Edit 'Metered network' +Value +GridItem +TableItem +ScrollItem
+                  Edit 'Tile updates' +Value +GridItem +TableItem +ScrollItem
+                TreeItem 'Code Editor' +ExpandCollapse +SelectionItem +ScrollItem
+                  Edit 'Name' +Value +GridItem +TableItem +ScrollItem
+                  Edit 'CPU time' +Value +GridItem +TableItem +ScrollItem
+                  Edit 'Network' +Value +GridItem +TableItem +ScrollItem
+                  Edit 'Metered network' +Value +GridItem +TableItem +ScrollItem
+                  Edit 'Tile updates' +Value +GridItem +TableItem +ScrollItem
+                TreeItem 'Image Viewer' +ExpandCollapse +SelectionItem +ScrollItem
+                  Edit 'Name' +Value +GridItem +TableItem +ScrollItem
+                  Edit 'CPU time' +Value +GridItem +TableItem +ScrollItem
+                  Edit 'Network' +Value +GridItem +TableItem +ScrollItem
+                  Edit 'Metered network' +Value +GridItem +TableItem +ScrollItem
+                  Edit 'Tile updates' +Value +GridItem +TableItem +ScrollItem
+                TreeItem 'Mail Client' +ExpandCollapse +SelectionItem +ScrollItem
+                  Edit 'Name' +Value +GridItem +TableItem +ScrollItem
+                  Edit 'CPU time' +Value +GridItem +TableItem +ScrollItem
+                  Edit 'Network' +Value +GridItem +TableItem +ScrollItem
+                  Edit 'Metered network' +Value +GridItem +TableItem +ScrollItem
+                  Edit 'Tile updates' +Value +GridItem +TableItem +ScrollItem
+                TreeItem 'Maps' +ExpandCollapse +SelectionItem +ScrollItem
+                  Edit 'Name' +Value +GridItem +TableItem +ScrollItem
+                  Edit 'CPU time' +Value +GridItem +TableItem +ScrollItem
+                  Edit 'Network' +Value +GridItem +TableItem +ScrollItem
+                  Edit 'Metered network' +Value +GridItem +TableItem +ScrollItem
+                  Edit 'Tile updates' +Value +GridItem +TableItem +ScrollItem
+                TreeItem 'Music Player' +ExpandCollapse +SelectionItem +ScrollItem
+                  Edit 'Name' +Value +GridItem +TableItem +ScrollItem
+                  Edit 'CPU time' +Value +GridItem +TableItem +ScrollItem
+                  Edit 'Network' +Value +GridItem +TableItem +ScrollItem
+                  Edit 'Metered network' +Value +GridItem +TableItem +ScrollItem
+                  Edit 'Tile updates' +Value +GridItem +TableItem +ScrollItem
+                ...
+            Pane ''
+      Pane ''
+        Pane ''
+          ToolBar ''
+            Button 'Run new task' help='Run a new task' +Invoke
+            Button 'More commands' help='More commands' +Invoke
+        Edit '' help='Find by name, publisher or PID' +Value
+          Edit '' help='Search...' +Value
+          Button 'Search' help='Search' +Invoke
+    Pane ''
+    Pane ''
+      Tab 'Tab control' +Selection
+        TabItem 'Processes' +SelectionItem
+        TabItem 'Performance' +SelectionItem
+        TabItem 'App history' +SelectionItem
+        TabItem 'Startup' +SelectionItem
+        TabItem 'Users' +SelectionItem
+        TabItem 'Details' +SelectionItem
+        TabItem 'Services' +SelectionItem
+
+Start: DataGrid 'List of items' +Selection +Scroll +Grid +Table +ItemContainer
+Tab: HeaderItem 'Name Sorted (ascending)' +Invoke
+Tab: Button 'Fewer details' help='Switch to the short list of open apps' +Invoke
+Tab: TabItem 'App history' +SelectionItem
+Tab: Button 'Run new task' help='Run a new task' +Invoke
+Tab: Edit '' help='Search...' +Value
+Shift+Tab: Button 'Run new task' help='Run a new task' +Invoke
+Shift+Tab: TabItem 'App history' +SelectionItem
+Shift+Tab: Button 'Fewer details' help='Switch to the short list of open apps' +Invoke
+Shift+Tab: HeaderItem 'Name Sorted (ascending)' +Invoke
+Shift+Tab: DataGrid 'List of items' +Selection +Scroll +Grid +Table +ItemContainer
+Ctrl+Tab: TabItem 'Startup' +SelectionItem

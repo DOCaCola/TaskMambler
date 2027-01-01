@@ -1,0 +1,178 @@
+Window 'Task Mambler' +Window +Transform
+  StatusBar ''
+    ToolBar ''
+      Button 'Fewer details' help='Switch to the short list of open apps' +Invoke
+    Text 'CPU Usage: 3%'
+    Text 'Physical Memory: 60%'
+    Text 'Processes: 250'
+  Pane ''
+    Pane ''
+      Pane ''
+        Pane 'Processes'
+          Pane ''
+            Pane 'View' help='View'
+              ScrollBar '' +RangeValue
+              ScrollBar '' +RangeValue
+              Header 'Column header' help='Column header'
+                HeaderItem 'Name Sorted (ascending)' +Invoke
+                HeaderItem 'Status' +Invoke
+                HeaderItem 'CPU' help='Share of the processor time of all cores' +Invoke
+                  Edit '3%' +Value
+                HeaderItem 'Memory' help='Physical memory that running processes occupy' +Invoke
+                  Edit '60%' +Value
+                HeaderItem 'Disk' help='Data read and written on all disks' +Invoke
+                  Edit '7%' +Value
+                HeaderItem 'Network' help='Data sent and received over the network' +Invoke
+                  Edit '17%' +Value
+                HeaderItem 'GPU' help='Use of the busiest GPU engine' +Invoke
+                  Edit '0%' +Value
+                HeaderItem 'GPU engine' +Invoke
+                ...
+              DataGrid 'List of items' +Selection +Scroll +Grid +Table +ItemContainer
+                Group 'Apps' +Value +ScrollItem +ItemContainer
+                  TreeItem 'Process: Code Editor' +ExpandCollapse +SelectionItem +ScrollItem +ItemContainer
+                    Edit 'Name' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'Status' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'CPU' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'Memory' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'Disk' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'Network' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'GPU' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'GPU engine' +Value +GridItem +TableItem +ScrollItem
+                    ...
+                  TreeItem 'Process: Image Viewer' +ExpandCollapse +SelectionItem +ScrollItem +ItemContainer
+                    Edit 'Name' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'Status' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'CPU' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'Memory' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'Disk' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'Network' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'GPU' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'GPU engine' +Value +GridItem +TableItem +ScrollItem
+                    ...
+                  TreeItem 'Process: Mail Client' +ExpandCollapse +SelectionItem +ScrollItem +ItemContainer
+                    Edit 'Name' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'Status' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'CPU' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'Memory' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'Disk' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'Network' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'GPU' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'GPU engine' +Value +GridItem +TableItem +ScrollItem
+                    ...
+                  TreeItem 'Process: Music Player' +ExpandCollapse +SelectionItem +ScrollItem +ItemContainer
+                    Edit 'Name' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'Status' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'CPU' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'Memory' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'Disk' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'Network' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'GPU' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'GPU engine' +Value +GridItem +TableItem +ScrollItem
+                    ...
+                  TreeItem 'Process: Terminal' +ExpandCollapse +SelectionItem +ScrollItem +ItemContainer
+                    Edit 'Name' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'Status' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'CPU' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'Memory' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'Disk' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'Network' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'GPU' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'GPU engine' +Value +GridItem +TableItem +ScrollItem
+                    ...
+                  TreeItem 'Process: Text Editor' +ExpandCollapse +SelectionItem +ScrollItem +ItemContainer
+                    Edit 'Name' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'Status' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'CPU' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'Memory' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'Disk' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'Network' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'GPU' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'GPU engine' +Value +GridItem +TableItem +ScrollItem
+                    ...
+                  TreeItem 'Process: Web Browser' +ExpandCollapse +SelectionItem +ScrollItem +ItemContainer
+                    Edit 'Name' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'Status' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'CPU' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'Memory' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'Disk' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'Network' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'GPU' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'GPU engine' +Value +GridItem +TableItem +ScrollItem
+                    ...
+                  TreeItem 'Process: Windows Explorer' +ExpandCollapse +SelectionItem +ScrollItem +ItemContainer
+                    Edit 'Name' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'Status' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'CPU' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'Memory' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'Disk' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'Network' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'GPU' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'GPU engine' +Value +GridItem +TableItem +ScrollItem
+                    ...
+                Group 'Background processes' +Value +ScrollItem +ItemContainer
+                  TreeItem 'Process: Audio Helper' +ExpandCollapse +SelectionItem +ScrollItem
+                    Edit 'Name' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'Status' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'CPU' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'Memory' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'Disk' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'Network' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'GPU' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'GPU engine' +Value +GridItem +TableItem +ScrollItem
+                    ...
+                  TreeItem 'Process: Audio Helper' +ExpandCollapse +SelectionItem +ScrollItem
+                    Edit 'Name' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'Status' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'CPU' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'Memory' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'Disk' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'Network' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'GPU' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'GPU engine' +Value +GridItem +TableItem +ScrollItem
+                    ...
+                  TreeItem 'Process: Audio Helper' +ExpandCollapse +SelectionItem +ScrollItem
+                    Edit 'Name' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'Status' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'CPU' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'Memory' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'Disk' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'Network' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'GPU' +Value +GridItem +TableItem +ScrollItem
+                    Edit 'GPU engine' +Value +GridItem +TableItem +ScrollItem
+                    ...
+            Pane ''
+      Pane ''
+        Pane ''
+          ToolBar ''
+            Button 'Run new task' help='Run a new task' +Invoke
+            Separator ''
+            Button 'End task' help='End the selected process' +Invoke
+            Button 'Efficiency mode' help='Run the process with low priority to save power' +Invoke
+            Button 'More commands' help='More commands' +Invoke
+        Edit '' help='Find by name, publisher or PID' +Value
+          Edit '' help='Search...' +Value
+          Button 'Search' help='Search' +Invoke
+    Pane ''
+    Pane ''
+      Tab 'Tab control' +Selection
+        TabItem 'Processes' +SelectionItem
+        TabItem 'Performance' +SelectionItem
+        TabItem 'App history' +SelectionItem
+        TabItem 'Startup' +SelectionItem
+        TabItem 'Users' +SelectionItem
+        TabItem 'Details' +SelectionItem
+        TabItem 'Services' +SelectionItem
+
+Start: DataGrid 'List of items' +Selection +Scroll +Grid +Table +ItemContainer
+Tab: HeaderItem 'Name Sorted (ascending)' +Invoke
+Tab: Button 'Fewer details' help='Switch to the short list of open apps' +Invoke
+Tab: TabItem 'Processes' +SelectionItem
+Tab: Button 'Run new task' help='Run a new task' +Invoke
+Tab: Edit '' help='Search...' +Value
+Shift+Tab: Button 'Run new task' help='Run a new task' +Invoke
+Shift+Tab: TabItem 'Processes' +SelectionItem
+Shift+Tab: Button 'Fewer details' help='Switch to the short list of open apps' +Invoke
+Shift+Tab: HeaderItem 'Name Sorted (ascending)' +Invoke
+Shift+Tab: DataGrid 'List of items' +Selection +Scroll +Grid +Table +ItemContainer
+Ctrl+Tab: TabItem 'Performance' +SelectionItem

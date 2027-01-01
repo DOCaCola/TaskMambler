@@ -1,0 +1,5 @@
+/build/
+/out/
+CMakeUserPresets.json
+/tests/screenshots/**/*.current.png
+/tests/uia/*.current.txt

@@ -1,0 +1,93 @@
+{
+  "version": 10,
+  "root": {
+    "class": "TForm",
+    "name": "RecoveryForm",
+    "properties": {
+      "BackgroundColor": "Window",
+      "Caption": "Task Mambler - Memory recovery",
+      "FormStyle": "StayOnTop",
+      "Geometry": {
+        "x": 200,
+        "y": 200,
+        "clientWidth": 440,
+        "clientHeight": 404
+      },
+      "MinWidth": 440,
+      "MinHeight": 244
+    },
+    "components": [
+      {
+        "class": "TLabel",
+        "name": "LowMemoryTitle",
+        "parent": "RecoveryForm",
+        "properties": {
+          "Anchors": ["Left", "Top", "Right"],
+          "Caption": "Windows is almost out of memory",
+          "Font": {
+            "family": "Segoe UI",
+            "pointSize": 16
+          },
+          "Geometry": {
+            "x": 20,
+            "y": 25,
+            "width": 400,
+            "height": 30
+          }
+        }
+      },
+      {
+        "class": "TLabel",
+        "name": "LowMemoryDescription",
+        "parent": "RecoveryForm",
+        "properties": {
+          "Anchors": ["Left", "Top", "Right"],
+          "Caption": "These programs use the most memory. End the ones you don't need to keep Windows responsive.",
+          "Geometry": {
+            "x": 20,
+            "y": 63,
+            "width": 400,
+            "height": 33
+          },
+          "WordWrap": true
+        }
+      },
+      {
+        "class": "TDataGrid",
+        "name": "Processes",
+        "parent": "RecoveryForm",
+        "properties": {
+          "Anchors": ["Left", "Top", "Right", "Bottom"],
+          "Geometry": {
+            "x": 20,
+            "y": 104,
+            "width": 400,
+            "height": 260
+          },
+          "RowSelect": true,
+          "MultiSelect": false,
+          "LabelTips": true,
+          "HeaderTabStop": true,
+          "LockFrozenColumns": true,
+          "SmoothScroll": "Horizontal"
+        }
+      },
+      {
+        "class": "TButton",
+        "name": "EndTask",
+        "parent": "RecoveryForm",
+        "properties": {
+          "Anchors": ["Right", "Bottom"],
+          "Caption": "&End task",
+          "Enabled": false,
+          "Geometry": {
+            "x": 328,
+            "y": 372,
+            "width": 92,
+            "height": 24
+          }
+        }
+      }
+    ]
+  }
+}

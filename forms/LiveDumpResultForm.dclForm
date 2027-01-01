@@ -1,0 +1,86 @@
+{
+  "version": 10,
+  "root": {
+    "class": "TForm",
+    "name": "LiveDumpResultForm",
+    "properties": {
+      "BorderStyle": "Dialog",
+      "CancelButton": {
+        "$ref": "OkButton"
+      },
+      "Caption": "Capture kernel memory dump",
+      "Geometry": {
+        "x": 200,
+        "y": 200,
+        "clientWidth": 321,
+        "clientHeight": 130
+      }
+    },
+    "components": [
+      {
+        "class": "TLabel",
+        "name": "CreatedLabel",
+        "parent": "LiveDumpResultForm",
+        "properties": {
+          "Caption": "The dump file was saved.\r\n\r\nYou can find it here:",
+          "Geometry": {
+            "x": 11,
+            "y": 11,
+            "width": 300,
+            "height": 41
+          },
+          "WordWrap": true
+        }
+      },
+      {
+        "class": "TButton",
+        "name": "OkButton",
+        "parent": "LiveDumpResultForm",
+        "properties": {
+          "Caption": "OK",
+          "Geometry": {
+            "x": 113,
+            "y": 98,
+            "width": 75,
+            "height": 24
+          },
+          "ModalResult": "Accepted"
+        }
+      },
+      {
+        "class": "TButton",
+        "name": "OpenLocationButton",
+        "parent": "LiveDumpResultForm",
+        "properties": {
+          "Caption": "Open file location",
+          "Geometry": {
+            "x": 194,
+            "y": 98,
+            "width": 120,
+            "height": 24
+          }
+        },
+        "events": {
+          "OnClick": "OpenLocationClicked"
+        }
+      },
+      {
+        "class": "TTextEdit",
+        "name": "PathEdit",
+        "parent": "LiveDumpResultForm",
+        "properties": {
+          "BackgroundColor": "ControlFace",
+          "Border": false,
+          "Geometry": {
+            "x": 11,
+            "y": 55,
+            "width": 300,
+            "height": 41
+          },
+          "Multiline": true,
+          "ReadOnly": true
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,99 @@
+Window 'Task Mambler' +Window +Transform
+  StatusBar ''
+    ToolBar ''
+      Button 'Fewer details' help='Switch to the short list of open apps' +Invoke
+    Text 'CPU Usage: 3%'
+    Text 'Physical Memory: 60%'
+    Text 'Processes: 250'
+  Pane ''
+    Pane ''
+      Pane ''
+        Pane 'Startup'
+          Pane ''
+            Pane ''
+              Text 'Last BIOS time: '
+              Text '8.4 seconds'
+            Pane 'View' help='View'
+              Header 'Column header' help='Column header'
+                HeaderItem 'Name Sorted (ascending)' +Invoke
+                HeaderItem 'Publisher' +Invoke
+                HeaderItem 'Status' +Invoke
+                HeaderItem 'Startup impact' help='How much the app slows down signing in, judged by its CPU and disk use at the last start' +Invoke
+              DataGrid 'List of items' +Selection +Scroll +Grid +Table +ItemContainer
+                TreeItem 'Audio Helper' +ExpandCollapse +SelectionItem +ScrollItem
+                  Edit 'Name' +Value +GridItem +TableItem +ScrollItem
+                  Edit 'Publisher' +Value +GridItem +TableItem +ScrollItem
+                  Edit 'Status' +Value +GridItem +TableItem +ScrollItem
+                  Edit 'Startup impact' +Value +GridItem +TableItem +ScrollItem
+                TreeItem 'Backup Agent' +ExpandCollapse +SelectionItem +ScrollItem
+                  Edit 'Name' +Value +GridItem +TableItem +ScrollItem
+                  Edit 'Publisher' +Value +GridItem +TableItem +ScrollItem
+                  Edit 'Status' +Value +GridItem +TableItem +ScrollItem
+                  Edit 'Startup impact' +Value +GridItem +TableItem +ScrollItem
+                TreeItem 'Chat' +ExpandCollapse +SelectionItem +ScrollItem
+                  Edit 'Name' +Value +GridItem +TableItem +ScrollItem
+                  Edit 'Publisher' +Value +GridItem +TableItem +ScrollItem
+                  Edit 'Status' +Value +GridItem +TableItem +ScrollItem
+                  Edit 'Startup impact' +Value +GridItem +TableItem +ScrollItem
+                TreeItem 'Cloud Sync' +ExpandCollapse +SelectionItem +ScrollItem
+                  Edit 'Name' +Value +GridItem +TableItem +ScrollItem
+                  Edit 'Publisher' +Value +GridItem +TableItem +ScrollItem
+                  Edit 'Status' +Value +GridItem +TableItem +ScrollItem
+                  Edit 'Startup impact' +Value +GridItem +TableItem +ScrollItem
+                TreeItem 'Display Driver Tray' +ExpandCollapse +SelectionItem +ScrollItem
+                  Edit 'Name' +Value +GridItem +TableItem +ScrollItem
+                  Edit 'Publisher' +Value +GridItem +TableItem +ScrollItem
+                  Edit 'Status' +Value +GridItem +TableItem +ScrollItem
+                  Edit 'Startup impact' +Value +GridItem +TableItem +ScrollItem
+                TreeItem 'Game Overlay' +ExpandCollapse +SelectionItem +ScrollItem
+                  Edit 'Name' +Value +GridItem +TableItem +ScrollItem
+                  Edit 'Publisher' +Value +GridItem +TableItem +ScrollItem
+                  Edit 'Status' +Value +GridItem +TableItem +ScrollItem
+                  Edit 'Startup impact' +Value +GridItem +TableItem +ScrollItem
+                TreeItem 'Music Player' +ExpandCollapse +SelectionItem +ScrollItem
+                  Edit 'Name' +Value +GridItem +TableItem +ScrollItem
+                  Edit 'Publisher' +Value +GridItem +TableItem +ScrollItem
+                  Edit 'Status' +Value +GridItem +TableItem +ScrollItem
+                  Edit 'Startup impact' +Value +GridItem +TableItem +ScrollItem
+                TreeItem 'Phone Companion' +ExpandCollapse +SelectionItem +ScrollItem
+                  Edit 'Name' +Value +GridItem +TableItem +ScrollItem
+                  Edit 'Publisher' +Value +GridItem +TableItem +ScrollItem
+                  Edit 'Status' +Value +GridItem +TableItem +ScrollItem
+                  Edit 'Startup impact' +Value +GridItem +TableItem +ScrollItem
+                ...
+            Pane ''
+      Pane ''
+        Pane ''
+          ToolBar ''
+            Button 'Run new task' help='Run a new task' +Invoke
+            Separator ''
+            Button 'Enable' help='Let the selected app start when you sign in' +Invoke
+            Button 'Disable' help='Keep the selected app from starting when you sign in' +Invoke
+            Button 'Properties' help='Show the file properties of the selected app' +Invoke
+            Button 'More commands' help='More commands' +Invoke
+        Edit '' help='Find by name, publisher or PID' +Value
+          Edit '' help='Search...' +Value
+          Button 'Search' help='Search' +Invoke
+    Pane ''
+    Pane ''
+      Tab 'Tab control' +Selection
+        TabItem 'Processes' +SelectionItem
+        TabItem 'Performance' +SelectionItem
+        TabItem 'App history' +SelectionItem
+        TabItem 'Startup' +SelectionItem
+        TabItem 'Users' +SelectionItem
+        TabItem 'Details' +SelectionItem
+        TabItem 'Services' +SelectionItem
+
+Start: DataGrid 'List of items' +Selection +Scroll +Grid +Table +ItemContainer
+Tab: HeaderItem 'Name Sorted (ascending)' +Invoke
+Tab: Button 'Fewer details' help='Switch to the short list of open apps' +Invoke
+Tab: TabItem 'Startup' +SelectionItem
+Tab: Button 'Run new task' help='Run a new task' +Invoke
+Tab: Edit '' help='Search...' +Value
+Shift+Tab: Button 'Run new task' help='Run a new task' +Invoke
+Shift+Tab: TabItem 'Startup' +SelectionItem
+Shift+Tab: Button 'Fewer details' help='Switch to the short list of open apps' +Invoke
+Shift+Tab: HeaderItem 'Name Sorted (ascending)' +Invoke
+Shift+Tab: DataGrid 'List of items' +Selection +Scroll +Grid +Table +ItemContainer
+Ctrl+Tab: TabItem 'Users' +SelectionItem
