@@ -53,7 +53,11 @@ TPicture Capture(HWND Window)
     const HBITMAP Bitmap =
         CreateDIBSection(Screen, reinterpret_cast<BITMAPINFO*>(&Header), DIB_RGB_COLORS, &Bits, nullptr, 0);
     const auto Previous = SelectObject(Memory, Bitmap);
-    PrintWindow(Window, Memory, PW_CLIENTONLY | PW_RENDERFULLCONTENT);
+    // The window's own surface holds what it has painted. PrintWindow would make the window paint
+    // again and can return that paint half done.
+    const HDC Surface = GetDC(Window);
+    BitBlt(Memory, 0, 0, Picture.Width, Picture.Height, Surface, 0, 0, SRCCOPY);
+    ReleaseDC(Window, Surface);
     GdiFlush();
     const auto* First = static_cast<const std::uint32_t*>(Bits);
     Picture.Pixels.assign(First, First + static_cast<std::size_t>(Picture.Width) * Picture.Height);
@@ -76,9 +80,8 @@ void WriteBitmap(const wchar_t* Path, const TPicture& Picture)
     Output.write(reinterpret_cast<const char*>(Picture.Pixels.data()), Size);
 }
 
-// PrintWindow reads what the window has painted without waiting for the program, so a
-// capture can meet a paint in progress. The picture counts once two captures a short
-// time apart are the same.
+// The surface is read without waiting for the program, so a capture can meet a paint in
+// progress. The picture counts once two captures a short time apart are the same.
 std::optional<TPicture> CaptureSettled(HWND Window)
 {
     auto Picture = Capture(Window);
